@@ -1,0 +1,6 @@
+[submodule "minimate-server"]
+	path = minimate-server
+	url = https://github.com/gawgua/minimate-server.git
+[submodule "minimate-esp"]
+	path = minimate-esp
+	url = https://github.com/gawgua/minimate-esp32s3-client.git
