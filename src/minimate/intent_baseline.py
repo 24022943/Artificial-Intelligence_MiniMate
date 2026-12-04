@@ -12,6 +12,9 @@ class IntentResult:
     name: str
     confidence: float
     matched_keywords: tuple[str, ...]
+    slots: tuple[tuple[str, str], ...] = ()
+    sub_action: str = ""
+    sub_confidence: float = 0.0
 
 
 def normalize(text: str) -> str:
@@ -27,6 +30,7 @@ INTENT_KEYWORDS: dict[str, tuple[str, ...]] = {
     "greeting": ("xin chao", "chao", "hello", "hi minimate"),
     "focus_session_control": (
         "bat dau hoc", "bat dau phien hoc", "hoc trong", "bat dau pomodoro",
+        "tam dung hoc", "tam dung phien", "tiep tuc hoc", "tiep tuc phien", "pause phien", "resume phien",
         "huy phien", "dung hoc", "ket thuc phien", "huy hoc",
     ),
     "check_focus_session": (
@@ -57,7 +61,7 @@ class KeywordIntentClassifier:
         # These actions are outside the current supported feature set.
         unsupported = re.search(
             r"\b(?:xoa|huy|bo|sua|doi|doi gio|doi ngay)\b.{0,40}\b(?:loi nhac|lich nhac|reminder)\b"
-            r"|\b(?:tam dung|tiep tuc|keo dai)\b.{0,30}\b(?:phien|dong ho|bo dem)\b"
+            r"|\b(?:keo dai)\b.{0,30}\b(?:phien|dong ho|bo dem)\b"
             r"|\b(?:them|cong)\b.{0,30}\bphut\b.{0,30}\b(?:phien|dong ho|bo dem)\b"
             r"|\b(?:mo|bat)\s+camera\b",
             normalized,

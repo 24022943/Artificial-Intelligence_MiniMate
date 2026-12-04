@@ -1,0 +1,60 @@
+{
+  "model_type": "minimate_joint_3head_roberta",
+  "version": "v3_3head_llm_gold",
+  "base_model": "hf_joint_v2",
+  "max_length": 64,
+  "intent_labels": [
+    "check_focus_session",
+    "focus_session_control",
+    "greeting",
+    "open_question",
+    "out_of_scope",
+    "repeat_response",
+    "schedule_reminder"
+  ],
+  "sub_action_labels": [
+    "greeting_hello",
+    "greeting_bye",
+    "focus_start",
+    "focus_pause",
+    "focus_resume",
+    "focus_cancel",
+    "check_remaining",
+    "check_elapsed",
+    "check_status",
+    "reminder_create",
+    "reminder_lookup",
+    "reminder_delete",
+    "repeat_last",
+    "faq_question",
+    "oos_unsupported",
+    "oos_clarification"
+  ],
+  "slot_labels": [
+    "O",
+    "B-TASK",
+    "I-TASK",
+    "B-DATE",
+    "I-DATE",
+    "B-TIME",
+    "I-TIME",
+    "B-PERIOD",
+    "I-PERIOD",
+    "B-RELATIVE",
+    "I-RELATIVE",
+    "B-DURATION",
+    "I-DURATION",
+    "B-REPEAT",
+    "I-REPEAT"
+  ],
+  "entity_types": [
+    "TASK",
+    "DATE",
+    "TIME",
+    "PERIOD",
+    "RELATIVE",
+    "DURATION",
+    "REPEAT"
+  ],
+  "slot_dropout": 0.1
+}

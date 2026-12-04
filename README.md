@@ -1,132 +1,87 @@
-# MINIMATE — quản lý phiên học và lời nhắc trên PC
+# MINIMATE Joint v3 — Bản Độc Lập Tinh Giản (100% ONNX Runtime · Offline CPU)
 
-Bản bàn giao hiện thực quản lý phiên học, lịch nhắc việc, FAQ học tập và luồng
-điều phối 7 intent trên máy tính. Mặc định dùng BamiBERT local đã tinh chỉnh;
-keyword/rule vẫn có để so sánh bằng `--classifier keyword` và không cần thư viện ngoài.
+Phiên bản đóng gói gọn nhẹ (~211 MB cả 3 model), chạy **100% offline trên CPU** bằng **ONNX Runtime** — **không cần cài PyTorch hay Transformers**:
 
-Khi chạy CLI, dữ liệu thử nghiệm được lưu cục bộ tại `data/minimate.db` bằng
-SQLite: các bảng phiên học hiện tại, lịch sử lệnh và lời nhắc.
+| Thành phần | Model / Engine | Kích thước | Độ trễ CPU (i5) |
+|---|---|---:|---:|
+| **ASR** (Giọng nói → Văn bản) | `Zipformer-30M-RNNT-6000h INT8 + BPE Hotwords` (`sherpa-onnx`) | ~34 MB | ~45–150 ms |
+| **NLU** (Hiểu ý định + Hành động + Slot) | `hf_joint_v3` **ONNX INT8** — 3-Head (7 Intent + 16 Sub-Action + 15 Slot BIO) | **99,5 MB** | **~14,7 ms** |
+| **TTS** (Văn bản → Giọng nói) | `Piper vi_VN-vais1000-medium ONNX` (`piper-tts`) | ~63 MB | ~150–300 ms (cache `< 2 ms`) |
 
-## Model local và cài đặt Windows
+> Đã loại bỏ hoàn toàn `VieNeu-TTS`, `PhoWhisper`, `hf_intent_v4`, `reminder_parser.py`, `joint_model.safetensors` (FP32 395 MB) và không phụ thuộc `torch`/`transformers`.
 
-Model được chọn: `models/hf_schedule_from_hf_v2`, tinh chỉnh tiếp từ
-`nguen2929/minimate_intent_classifier`. Trọng số `model.safetensors` là
-411.850.308 byte (khoảng 412 MB); toàn thư mục khoảng 413 MB, gồm tokenizer/config.
-Không tải model khi chạy; thiếu file hoặc thư viện thì báo lỗi, không tự đổi sang baseline.
+---
+
+## Cấu trúc thư mục
+
+```text
+minimate_joint_v3/
+├── docs/
+│   └── MINIMATE_Slide_Technical_Summary.md   # Tài liệu kỹ thuật & điểm số cho slide báo cáo
+├── models/
+│   ├── hf_joint_v3/                          # joint_model_int8.onnx (99,5 MB) + tokenizer.json
+│   ├── sherpa-onnx-zipformer-vi-30M-int8-2026-02-09/
+│   └── vits-piper-vi_VN-vais1000-medium/
+├── src/minimate/
+│   ├── asr.py                                # ZipformerASR + hotwords + chuẩn hóa "minimate"
+│   ├── nlu_joint.py                          # HFJointIntentSlotClassifier (ONNX INT8 + Rust tokenizers)
+│   ├── slot_normalizer.py                    # Chuẩn hóa slot ngày/giờ/lặp + 2 lớp an toàn
+│   ├── task_manager.py                       # Bộ điều phối phiên học, lịch nhắc, FAQ, OOS
+│   ├── tts.py                                # PiperTTS + NullTTS + chuẩn hóa ngày/giờ đọc
+│   ├── pipeline.py                           # Pipeline 1 lượt: Audio → ASR → NLU → TM → TTS
+│   ├── monitor_server.py                     # FastAPI + WebSocket server nội bộ (127.0.0.1)
+│   └── web/                                  # Giao diện theo dõi Live Inspector + Logs
+├── tests/
+│   └── test_standalone_v3.py                 # Bộ kiểm thử tự chứa + smoke test offline
+├── requirements.txt                          # Thuần ONNX (không cần PyTorch)
+└── run_minimate.ps1
+```
+
+---
+
+## Cách chạy nhanh (Windows PowerShell)
+
+### 1. Chạy trực tiếp trên máy hiện tại (tự nhận diện `.venv` cục bộ hoặc `..\minimate\.venv_voice`)
+
+```powershell
+cd d:\student\TTNT\minimate_joint_v3
+.\run_minimate.ps1
+```
+
+Tùy chọn:
+- Tắt loa TTS: `.\run_minimate.ps1 -Tts null`
+- Đổi cổng: `.\run_minimate.ps1 -Port 8766`
+- Không tự mở trình duyệt: `.\run_minimate.ps1 -NoBrowser`
+
+### 2. Cài mới trên máy khác (cực nhẹ — không cần PyTorch)
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\python.exe -m pip install torch transformers==4.57.1
-.venv\Scripts\Activate.ps1
-python src/main.py
-python src/main.py --classifier keyword
-python src/main.py --db :memory: --text "Bắt đầu học 25 phút"
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+.\run_minimate.ps1
 ```
 
-Trên máy hiện tại, `.venv_hf_test` cũng đã có thư viện tương thích; có thể chạy
-`.venv_hf_test\Scripts\python.exe -X utf8 src/main.py --db :memory:`.
-Launcher ưu tiên `.venv`, rồi `.venv_hf_test`, cuối cùng Python trong PATH;
-chuyển tiếp tham số, ví dụ `run_minimate.bat --classifier keyword`.
-
-Classifier nạp tokenizer/model một lần lúc khởi động, đọc `id2label` từ config,
-giữ dấu văn bản, dùng `truncation=True, max_length=32` giống `scripts/test_hf_intent.py`.
-Điểm softmax không bảo đảm dự đoán đúng. Câu dài bị cắt, câu phủ định, nhiều ý
-hoặc cách diễn đạt ngoài dữ liệu huấn luyện vẫn có thể nhận sai. Task Manager
-kiểm tra hành động trước khi cập nhật phiên; intent có điểm cao không đủ để bắt đầu/hủy.
-
-## Phạm vi lịch nhắc
-
-Đã hỗ trợ tạo và liệt kê lời nhắc sắp tới. Câu “Tôi có lịch gì vào ngày mai?”
-đi đến tra cứu và lọc riêng ngày mai. Không có ngày thì liệt kê các lời nhắc sắp tới.
-Model nhận xóa vào `schedule_reminder`; backend tìm lời nhắc theo nội dung (không
-phân biệt dấu/hoa thường), ngày và giờ nếu có. Một kết quả thì hỏi xác nhận;
-nhiều kết quả thì hiển thị danh sách đánh số, yêu cầu chọn một số rồi hỏi xác nhận;
-không có kết quả thì thông báo không tìm thấy. Không xóa hàng loạt.
-
-```text
-Xóa lời nhắc đi học ngày mai
-2
-đúng
-```
-
-`2` là số thứ tự trong danh sách vừa hiển thị, không phải ID SQLite.
-`đúng`, `đúng rồi`, `đồng ý`, `ừ`, `ok` xác nhận khi có yêu cầu đang chờ.
-`không`, `thôi`, `bỏ qua`, `hủy` bỏ thao tác xóa. Việc chọn số chưa xóa dữ liệu.
-Xóa thành công loại bỏ đúng bản ghi SQLite đã chọn; không có chức năng hoàn tác.
-Nếu bản ghi đã thay đổi từ lúc hỏi xác nhận, chương trình không xóa và yêu cầu tìm lại.
-Ngữ cảnh chờ chỉ tồn tại trong lần chạy hiện tại; xác nhận lặp không xóa thêm bản ghi.
-Chưa hỗ trợ sửa, lịch lặp hoặc thông báo đến hạn. “Vừa tạo” chưa được giải nghĩa
-thành bản ghi gần nhất; nên nêu nội dung/ngày cụ thể.
-FAQ hiện có vẫn được dùng cho `open_question`.
-
-## Kiểm thử tích hợp
-
-Bộ tách `src/minimate/reminder_parser.py` xử lý hành động, nội dung và thời điểm
-sau bước dự đoán. Mẫu tạo rõ ràng như “Nhắc tôi …” được ưu tiên khi điều phối
-nếu model nhận nhầm nhóm; confidence vẫn là điểm model, không phải độ chắc chắn của luật.
-Phần xử lý chạy
-sau model 7 intent, không thay trọng số model. Hỗ trợ ngày mai/sáng mai/chiều mai,
-hôm nay/sau N ngày; giờ dạng số như 9 giờ, 9:30, 9 giờ sáng, 3 giờ chiều.
-Nội dung giữ dấu tiếng Việt; hỗ trợ thời gian trước hoặc sau nội dung:
-
-```text
-Nhắc tôi 9 giờ sáng ngày mai làm bài kiểm tra
-Nhắc tôi sáng mai 9 giờ đi học
-Nhắc tôi đi học
-Sáng mai lúc 9 giờ
-```
-
-Câu thiếu dữ liệu được hỏi đúng phần thiếu, ngữ cảnh chỉ giữ trong lần chạy hiện tại.
-Yêu cầu “nhắc tôi” cũng được nhận ở giữa/cuối câu, ví dụ “Ngày mai tôi phải đi học,
-nhắc tôi vào lúc 2 giờ chiều” lưu nội dung “đi học”, giờ 14:00.
-Nhập `hủy`/`bỏ qua` để bỏ yêu cầu đang chờ, không xóa dữ liệu đã lưu.
-Câu đủ dữ liệu nhưng không có yêu cầu tạo rõ ràng, ví dụ “9 giờ sáng ngày mai đi học”,
-sẽ hỏi xác nhận nếu model phân loại vào lịch nhắc; trả lời `đồng ý` hoặc `không`.
-Giờ sai, thời điểm quá khứ hoặc nhiều thời điểm cần nhập lại. Lịch lặp vẫn chưa hỗ trợ.
-Bộ luật không bao phủ mọi câu tự nhiên, ngày viết số/chữ hoặc thời gian mơ hồ như “lát nữa”.
-
-`python -m unittest discover -s tests -v` dùng SQLite trong bộ nhớ/tệp tạm.
-Test classifier dùng giả lập thư viện để kiểm tra nạp một lần, nhãn config,
-đầu vào rỗng, lỗi thiếu thư viện/file và cách CLI chọn model mặc định.
-Đã thử thêm model local thật trong `.venv_hf_test` với `--db :memory:`:
-bắt đầu thiếu thời lượng → 25 phút, thời gian còn lại, tra cứu lịch, yêu cầu xóa,
-yêu cầu bật điều hòa. Không dùng SQLite thật để kiểm thử.
-
-## Bảy intent
-
-1. `greeting` — chào hỏi
-2. `focus_session_control` — bắt đầu hoặc hủy phiên học
-3. `check_focus_session` — hỏi thời gian còn lại hoặc trạng thái phiên
-4. `schedule_reminder` — tạo lời nhắc hoặc tra cứu lịch đã lưu
-5. `repeat_response` — yêu cầu nhắc lại phản hồi
-6. `open_question` — câu hỏi kiến thức/yêu cầu giải thích
-7. `out_of_scope` — yêu cầu ngoài phạm vi hoặc chưa đủ rõ để xử lý
-
-## Chạy thử
+### 3. Chạy kiểm thử tự chứa
 
 ```powershell
-python src/main.py --text "bắt đầu học 25 phút"
-python src/main.py
+cd d:\student\TTNT\minimate_joint_v3
+$env:PYTHONPATH = "d:\student\TTNT\minimate_joint_v3\src"
 python -m unittest discover -s tests -v
 ```
 
-Trên Windows, có thể nhấp đúp [`run_minimate.bat`](run_minimate.bat) để mở
-chương trình terminal. Máy cần có Python trong `PATH`.
+---
 
-## Câu thử nhanh
+## Tóm tắt kết quả đánh giá (`hf_joint_v3` ONNX INT8)
 
-```text
-Bắt đầu học 25 phút
-Còn bao lâu?
-Nhắc tôi nộp bài ngày mai lúc 8 giờ
-Xem lịch đã lưu
-Pomodoro là gì?
-Nhắc lại
-Ngày mai 8 giờ
-```
+- **Dung lượng NLU**: `395,1 MB (FP32)` → **`99,5 MB (ONNX INT8)`** (giảm **3,97×**).
+- **Khởi động pipeline**: **`~0,7s`** (nhanh hơn ~21× so với nạp PyTorch).
+- **Held-out 367 mẫu**: Intent `97,00%`, Sub-Action `97,28%`, Slot Micro-F1 `89,68%`, độ trễ trung bình **`14,7 ms`** (P95 `25,0 ms`).
+- **Curated Test 30 câu mới**: Intent `96,67%`, Sub-Action `96,67%`, Slot Micro-F1 `84,62%` (khớp 30/30 với FP32).
+- **119 câu giọng nói thực tế (Real ASR tiếng Việt)**:
+  - `predicted_intent` (model gốc): **`115/119 (96,6%)`**
+  - `Intent hiệu lực`: **`116/119 (97,5%)`**
+  - `Action`: **`115/119 (96,6%)`**
+  - `End-to-End`: **`105/119 (88,2%)`** (**100%** trên toàn bộ `105/105` câu ASR sạch)
 
-Mỗi lần nhập, terminal hiển thị câu trả lời dễ đọc và JSON response gồm
-`intent`, `confidence`, `action`, `text`, `device_state`, `session_state`.
-
-Xem kiến trúc, giao thức dữ liệu và tiêu chuẩn bàn giao tại
-[`docs/architecture.md`](docs/architecture.md).
+Xem chi tiết kiến trúc, biểu đồ pipeline và bảng so sánh các phiên bản tại `docs/MINIMATE_Slide_Technical_Summary.md`.

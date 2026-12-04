@@ -1,0 +1,8 @@
+{
+  "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-vi_VN-vais1000-medium.tar.bz2",
+  "archive_sha256": "fa1367710767d36ed5cf13b4a449e20c35ffd12791c2e47c2e64142bfa55551a",
+  "sha256": {
+    "vi_VN-vais1000-medium.onnx": "df1512ef3265609f147ae23726b8c8867c6d28e60acb9ffca3545e11783b809f",
+    "tokens.txt": "87c8ef66eae5473ed0cc0366b3964c736ca6c5f676c979522ea31234e47430b9"
+  }
+}

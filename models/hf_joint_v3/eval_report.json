@@ -1,0 +1,214 @@
+{
+  "version": "v3_3head_llm_gold",
+  "history": [
+    {
+      "phase": "warmup",
+      "epoch": 1,
+      "intent_acc": 0.9773,
+      "sub_action_acc": 0.7869,
+      "sub_action_macro_f1": 0.4838,
+      "slot_micro_f1": 0.9526
+    },
+    {
+      "phase": "joint",
+      "epoch": 1,
+      "loss": 0.9163,
+      "combined": 0.8844,
+      "intent_acc": 0.9688,
+      "intent_macro_f1": 0.9676,
+      "sub_action_acc": 0.9091,
+      "sub_action_macro_f1": 0.7559,
+      "slot_micro_f1": 0.9415
+    },
+    {
+      "phase": "joint",
+      "epoch": 2,
+      "loss": 0.8384,
+      "combined": 0.918,
+      "intent_acc": 0.9688,
+      "intent_macro_f1": 0.9696,
+      "sub_action_acc": 0.9205,
+      "sub_action_macro_f1": 0.8415,
+      "slot_micro_f1": 0.9504
+    },
+    {
+      "phase": "joint",
+      "epoch": 3,
+      "loss": 0.7281,
+      "combined": 0.9243,
+      "intent_acc": 0.9688,
+      "intent_macro_f1": 0.9701,
+      "sub_action_acc": 0.9347,
+      "sub_action_macro_f1": 0.87,
+      "slot_micro_f1": 0.9393
+    },
+    {
+      "phase": "joint",
+      "epoch": 4,
+      "loss": 0.6779,
+      "combined": 0.9236,
+      "intent_acc": 0.9773,
+      "intent_macro_f1": 0.977,
+      "sub_action_acc": 0.9489,
+      "sub_action_macro_f1": 0.8529,
+      "slot_micro_f1": 0.9484
+    },
+    {
+      "phase": "joint",
+      "epoch": 5,
+      "loss": 0.6417,
+      "combined": 0.9448,
+      "intent_acc": 0.9773,
+      "intent_macro_f1": 0.9785,
+      "sub_action_acc": 0.9517,
+      "sub_action_macro_f1": 0.908,
+      "slot_micro_f1": 0.9528
+    },
+    {
+      "phase": "joint",
+      "epoch": 6,
+      "loss": 0.6274,
+      "combined": 0.9476,
+      "intent_acc": 0.9773,
+      "intent_macro_f1": 0.9785,
+      "sub_action_acc": 0.9545,
+      "sub_action_macro_f1": 0.916,
+      "slot_micro_f1": 0.9528
+    }
+  ],
+  "heldout_test_367": {
+    "intent_acc": 0.97,
+    "intent_macro_f1": 0.967,
+    "sub_action_acc": 0.9728,
+    "sub_action_macro_f1": 0.9551,
+    "slot_micro_f1": 0.9015,
+    "per_entity": {
+      "TASK": {
+        "tp": 74,
+        "fp": 12,
+        "fn": 10,
+        "precision": 0.8605,
+        "recall": 0.881,
+        "f1": 0.8706
+      },
+      "DATE": {
+        "tp": 50,
+        "fp": 11,
+        "fn": 1,
+        "precision": 0.8197,
+        "recall": 0.9804,
+        "f1": 0.8929
+      },
+      "TIME": {
+        "tp": 41,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9762,
+        "recall": 1.0,
+        "f1": 0.988
+      },
+      "PERIOD": {
+        "tp": 37,
+        "fp": 10,
+        "fn": 0,
+        "precision": 0.7872,
+        "recall": 1.0,
+        "f1": 0.881
+      },
+      "RELATIVE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DURATION": {
+        "tp": 12,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.9231,
+        "recall": 0.9231,
+        "f1": 0.9231
+      },
+      "REPEAT": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "curated_test_30": {
+    "intent_acc": 0.9667,
+    "intent_macro_f1": 0.9808,
+    "sub_action_acc": 0.9667,
+    "sub_action_macro_f1": 0.9733,
+    "slot_micro_f1": 0.8462,
+    "per_entity": {
+      "TASK": {
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DATE": {
+        "tp": 8,
+        "fp": 3,
+        "fn": 1,
+        "precision": 0.7273,
+        "recall": 0.8889,
+        "f1": 0.8
+      },
+      "TIME": {
+        "tp": 4,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.5714,
+        "recall": 0.6667,
+        "f1": 0.6154
+      },
+      "PERIOD": {
+        "tp": 5,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.7143,
+        "recall": 1.0,
+        "f1": 0.8333
+      },
+      "RELATIVE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DURATION": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571
+      },
+      "REPEAT": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "adversarial_30": {
+    "correct": 29,
+    "total": 30,
+    "acc": 0.9667
+  }
+}

@@ -1,0 +1,60 @@
+# MINIMATE Vietnamese hotwords for sherpa-onnx Zipformer (modified_beam_search).
+# Format: <phrase> :<score>  (case is auto-matched to tokens.txt at load time)
+# Avoid 1-syllable common words and keep negation-sensitive pairs balanced.
+
+# Domain terms & assistant vocabulary
+pomodoro :2.5
+minimate :2.0
+chào minimate :2.5
+xin chào minimate :2.5
+minimate ơi :2.5
+tạm biệt minimate :2.0
+phiên học :2.0
+phiên tập trung :2.0
+lời nhắc :2.0
+lịch nhắc :2.0
+bộ đếm :1.8
+
+# focus_session_control
+bắt đầu học :1.5
+bắt đầu phiên học :1.8
+hủy phiên học :1.8
+dừng học :1.8
+dừng phiên học :1.5
+kết thúc phiên học :1.5
+bật đồng hồ :1.5
+tắt đồng hồ :1.5
+đếm ngược :1.5
+tập trung :1.5
+
+# check_focus_session
+còn bao lâu :1.5
+còn mấy phút :1.5
+thời gian còn lại :1.5
+đã học được bao lâu :1.5
+trạng thái phiên :1.5
+đồng hồ chạy chưa :1.5
+
+# schedule_reminder
+nhắc tôi :1.5
+nhắc em :1.5
+nhắc mình :1.5
+đặt lời nhắc :1.8
+tạo lời nhắc :1.8
+xem lịch đã lưu :1.5
+tra cứu lịch :1.5
+xóa lời nhắc :1.5
+xóa lịch nhắc :1.5
+ngày mốt :1.5
+nửa tiếng :1.5
+
+# repeat_response, greeting, FAQ
+nhắc lại :1.5
+lặp lại :1.5
+nói lại :1.5
+xin chào :1.5
+tạm biệt :1.5
+nghỉ giải lao :1.5
+trì hoãn :1.5
+lập kế hoạch :1.5
+ôn thi :1.5
