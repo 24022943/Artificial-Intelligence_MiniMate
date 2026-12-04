@@ -8,7 +8,6 @@ Phiên bản đóng gói gọn nhẹ (~211 MB cả 3 model), chạy **100% offli
 | **NLU** (Hiểu ý định + Hành động + Slot) | `hf_joint_v3` **ONNX INT8** — 3-Head (7 Intent + 16 Sub-Action + 15 Slot BIO) | **99,5 MB** | **~14,7 ms** |
 | **TTS** (Văn bản → Giọng nói) | `Piper vi_VN-vais1000-medium ONNX` (`piper-tts`) | ~63 MB | ~150–300 ms (cache `< 2 ms`) |
 
-> Đã loại bỏ hoàn toàn `VieNeu-TTS`, `PhoWhisper`, `hf_intent_v4`, `reminder_parser.py`, `joint_model.safetensors` (FP32 395 MB) và không phụ thuộc `torch`/`transformers`.
 
 ---
 
@@ -71,17 +70,7 @@ python -m unittest discover -s tests -v
 ```
 
 ---
+## 4. 
+ấn đúp file .bat
 
-## Tóm tắt kết quả đánh giá (`hf_joint_v3` ONNX INT8)
 
-- **Dung lượng NLU**: `395,1 MB (FP32)` → **`99,5 MB (ONNX INT8)`** (giảm **3,97×**).
-- **Khởi động pipeline**: **`~0,7s`** (nhanh hơn ~21× so với nạp PyTorch).
-- **Held-out 367 mẫu**: Intent `97,00%`, Sub-Action `97,28%`, Slot Micro-F1 `89,68%`, độ trễ trung bình **`14,7 ms`** (P95 `25,0 ms`).
-- **Curated Test 30 câu mới**: Intent `96,67%`, Sub-Action `96,67%`, Slot Micro-F1 `84,62%` (khớp 30/30 với FP32).
-- **119 câu giọng nói thực tế (Real ASR tiếng Việt)**:
-  - `predicted_intent` (model gốc): **`115/119 (96,6%)`**
-  - `Intent hiệu lực`: **`116/119 (97,5%)`**
-  - `Action`: **`115/119 (96,6%)`**
-  - `End-to-End`: **`105/119 (88,2%)`** (**100%** trên toàn bộ `105/105` câu ASR sạch)
-
-Xem chi tiết kiến trúc, biểu đồ pipeline và bảng so sánh các phiên bản tại `docs/MINIMATE_Slide_Technical_Summary.md`.
