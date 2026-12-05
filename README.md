@@ -2,7 +2,6 @@
 
 **Học phần:** Trí tuệ nhân tạo (INT3401 12) – Trường Đại học Công nghệ, ĐHQGHN (UET-VNU)  
 **Nhóm thực hiện:** Nhóm 10  
-**Repository:** `24022943/Artificial-Intelligence_MiniMate`
 
 ## 📖 Giới Thiệu Đề Tài
 
