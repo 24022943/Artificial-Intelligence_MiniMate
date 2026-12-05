@@ -1,0 +1,730 @@
+[
+  {
+    "id": "syn_c12628485d9242e4aebb",
+    "text": "Giúp mình bật lại phiên tập trung đi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_2695e5e4e8664bf6a75e",
+    "text": "Tạm nghỉ rồi, giờ mở tiếp nhé.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_c595bf9d999c40648db8",
+    "text": "Continue focus session dùm tôi nha.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_6b12d4837fc24e90ade6",
+    "text": "Khởi chạy lại buổi học thôi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_1a5b2099fddc4634bb28",
+    "text": "Mở phiên tập trung đi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_6fea2757a47d48e6b4d6",
+    "text": "Bật chế độ học lên nào.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_510a28d3a1f84d7a8cb3",
+    "text": "Start focus session ngay này.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_cce94c7107d74fc991fe",
+    "text": "Gọi mình dậy và bắt đầu học thôi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_53b21fd726dc4da7830c",
+    "text": "Đừng học nữa, tắt đi cho.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_5b64bc2a1d654a6faeaa",
+    "text": "Hủy hẹn tập trung luôn được không?",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_bdf4de511be3452ab98f",
+    "text": "Stop the focus session now.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_991079dcefdb44e9aefd",
+    "text": "Kết thúc buổi học này đi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_d52e044e9b7c4a2391ee",
+    "text": "Pause lại cho mình tí đã.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_5fe50561444546ee9bcd",
+    "text": "Dừng phiên học này chút xíu.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_c37fd6483a474230b023",
+    "text": "Hãy tạm ngưng focus session ngay.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_d5043a483b404ec69bca",
+    "text": "Đi nghỉ một lát đi, tạm dừng nhé.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_1119c69aa5094d7ebd74",
+    "text": "Vừa mới tạm dừng giờ tiếp tục đi nào.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_78ddd32493f44d0f89d1",
+    "text": "Mở lại buổi học trên đó giúp mình.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_1c40816420cd456cb8ac",
+    "text": "Resume the session please.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_9c4378cf58c34195a1c8",
+    "text": "Bật lại màn hình tập trung đi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_f1a4745b9d864679b0ed",
+    "text": "Continue the study session I paused earlier.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_43a3907a968c4c70beef",
+    "text": "Nói tiếp giúp mình nhé, mình nghỉ hồi trước rồi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_8bff996a772b4068ae35",
+    "text": "Hết giờ chưa mà? Mình muốn làm tiếp bài toán cũ đó.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_690c91262ba44168b080",
+    "text": "Bấm nút resume đi, mình cần ôn lại phần điện tử.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_6cb782268b6a4d1191ae",
+    "text": "Let's start a new focus session on biology now.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_c7b60c01c55442549fdb",
+    "text": "Cho mình khởi động phiên học môn lịch sử đi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_69fe617986a64b28a980",
+    "text": "Khởi chạy app này cho, giờ muốn ôn lại hóa học.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_bd2b70daba8148809e17",
+    "text": "Bắt đầu giúp em một vòng học 30 phút nhé.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_5f3721192c5242ebb395",
+    "text": "Stop the current session and cancel everything.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_acd0df45ccb543d0be6d",
+    "text": "Thôi được rồi, hủy luôn cái hẹn học này đi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_b737ef48828443849817",
+    "text": "Kết thúc phiên tập trung ngay, giờ không muốn làm nữa.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_dd453ab014b84e589a50",
+    "text": "Hết giờ chưa? Không còn thì hủy luôn giúp mình.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_e6e91101d4d14c65a186",
+    "text": "Pause the current study session for a bit.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_34b8e071045141b0b327",
+    "text": "Khoảng 5 phút nữa mới quay lại, tạm dừng giúp em nhé.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_d59ba391ba7744eb9570",
+    "text": "Mình cần nghỉ một chút, pause cái phiên học đi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_db267af4d5fb45c2a437",
+    "text": "Tạm dừng trước đã, mẹ kêu điện thoại.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_b0c95da1a52448c58950",
+    "text": "Giữ nguyên chỗ mình đang làm mà, tiếp tục giúp em.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_b3793aaba4ad4b1d90d6",
+    "text": "Mở lại phần văn mẫu kia đi, bị gián đoạn lúc nãy.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_60a9a575d51e46779890",
+    "text": "Trở lại đúng lúc mà, đừng bắt đầu bài mới nhé.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_a5a08d7e7a524e8bb18e",
+    "text": "Hồi trước dừng ở đâu thì tiếp đó đi cho nhanh.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_57f11f9d5f9746e383b5",
+    "text": "Ok, hãy tiếp tục đi anh.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_21451d53a7524a5e8b03",
+    "text": "Mình bị ngắt kết nối, nhớ là nối lại buổi học đó không?",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_94f9869d346a44ba9503",
+    "text": "Nối lại giúp em nhé, em đang ở giữa bài giải tích đấy.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_e6fb75536f4b455d95ac",
+    "text": "Tiếp tục phiên cũ nào!",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_678eebe0dcea44ff8b08",
+    "text": "Cho mình bắt đầu 1 vòng tập trung đi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_30be7731b15d41e08b8e",
+    "text": "Mở session học nhé, chủ đề là ngữ pháp tiếng anh.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_3d4025f0c720487aa35e",
+    "text": "Bắt đầu giờ học nào em, để không bị phân tâm nữa.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_cf0e90953059408da912",
+    "text": "Khởi động phiên học mới ngay.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_e7829ed8702e4fd2b025",
+    "text": "Dừng lại đi, mình cần nghỉ ngơi trước.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_a34bd30de29c4202bf4a",
+    "text": "Hết giờ rồi, hãy hủy session này luôn nhé.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_041571e98b19431e8c1a",
+    "text": "Tắt phiên tập trung đi anh, giờ mình phải làm việc khác rồi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_0a35f73ece8c4a019d12",
+    "text": "Kết thúc buổi học ngay bây giờ.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_a800631e30fd43e3a269",
+    "text": "Giữ nguyên vị trí và tạm dừng đi nhé, mẹ gọi điện vào đây.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_33e96fbc6c4e4539a6ab",
+    "text": "Đừng giải thích thêm nữa, pause giúp em một lát đã.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_16f08a5753fe4e8da3d1",
+    "text": "Tạm nghỉ trước khi tiếp tục, mình phải đi vệ sinh.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_d8023987410c4f7280c5",
+    "text": "Giữ lại cho mình nhé, phút này không học được.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_965f258eb60f420aa294",
+    "text": "Đã xong việc vặt chưa? Tiếp tục bài toán trước đi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_c5355688959c41208505",
+    "text": "Chào MiniMate, hồi nãy mình đang học phần động lực học đấy.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_8fd8b3fc22664904896f",
+    "text": "Hết giờ nghỉ trưa rồi, nhớ là quay lại buổi học cũ không?",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_b5fcbd85d30746e69b3b",
+    "text": "Cứ tiếp tục từ chỗ vừa dừng giúp em nhé.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_6498adb6354a4bbcba40",
+    "text": "Ôi MiniMate, mình vừa lướt web xong rồi, còn lại phần toán đó thì tiếp tục đi nhé.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_06514f681f9d499ca1ed",
+    "text": "Mình vừa đi vệ sinh xong, giờ hãy nối lại phiên tập trung của lúc nãy được không?",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_1b8a67ac8f7449a6b71b",
+    "text": "Tạm ngưng lúc nãy là để uống nước thôi, giờ mình muốn quay trở lại học tiếp.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_e3f4decdf005493e8372",
+    "text": "Hề hè, mình làm việc khác tí rồi mà giờ muốn nối lại bài toán đang dở kia nè.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_46b9054f29fa4607b486",
+    "text": "Bắt đầu giờ học cho tôi",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_9cc6915d063b4ff18ed9",
+    "text": "Mở phiên tập trung đi con",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_34de2591bc614f9cbd44",
+    "text": "Bây giờ vào học nào",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_68ad6850f5bd429e884d",
+    "text": "Giúp tôi bật chế độ focus nhé",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_041fb90bd7da459c8dba",
+    "text": "Hết hứng rồi, tắt ngay đi",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_499275f217eb44f2bad1",
+    "text": "Cạn hàng rồi, hủy luôn cho",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_cfac3af7f5a9429ba774",
+    "text": "Đừng làm nữa, đóng phiên đi",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_286d64a62d2d4f3da979",
+    "text": "Tôi chán quá, cắt luôn nhé",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_eaf26f166a5b4f6887d3",
+    "text": "Chờ tí sau, tạm nghỉ giúp mình đã",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_f03697fa999a44e88dd4",
+    "text": "Đi uống nước rồi quay lại tiếp tục nha",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_af589231b7bf423aadd8",
+    "text": "Dừng một lát đi con",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_aa8c8d4092bc44f98455",
+    "text": "Khoảng 5 phút nữa mới làm tiếp, tạm dừng luôn",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_9c66253c22364a1988f9",
+    "text": "Mình quay lại luôn được không?",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_b4d37e6d4a914e58b472",
+    "text": "Bắt đầu tiếp đi em ơi.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_d61ae4a1f7e14739b478",
+    "text": "Mở máy đi, mình muốn làm tiếp.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_039bc461a5f94387a06c",
+    "text": "Vẫn giữ chỗ đó, vào tiếp nha.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_2d95520d30864500b205",
+    "text": "Bấm pause đi MiniMate, tớ cần nghỉ chút.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_a8ef778f13d44a418e98",
+    "text": "Tạm dừng cái đồng hồ này với nhé, có chuyện gấp phải xử lý.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_0205d422aade4e1789b3",
+    "text": "Đừng chạy nữa tí, tớ sẽ quay lại sau, giúp pause luôn.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_d0b70cae88b646ea8ad3",
+    "text": "Chờ đã nào MiniMate, hiện tại tớ muốn tạm dừng phiên tập trung.",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_14ad58c7022a4f599420",
+    "text": "Em cần tạm dừng phiên đi lấy nước tí đã",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_4f3204d8f6f340f28098",
+    "text": "Tạm giúp em nhé, em phải đi vệ sinh rồi",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_945b778a5dc84a5787b3",
+    "text": "Giờ cho em nghỉ 5 phút đã",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_f57ce794e6814fd29ca5",
+    "text": "Dừng lại đi em thấy mệt lắm",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_e957f2b7162f400082a5",
+    "text": "Mọi người ơi, có việc gấp mình tạm dừng đi trước đã",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_af3c7e7a408d4633b67d",
+    "text": "Cuộc gọi đến rồi, mình pause phiên đi nha",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_ccbd5fb9aab04951b151",
+    "text": "Đừng chạy nữa cho em, em phải xử lý cú call này",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_21db39945565470aa6b5",
+    "text": "Tạm nghỉ nhé, có việc quan trọng đột xuất",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_c1657f70c8de468b8908",
+    "text": "Em buồn ngủ quá, tạm dừng đi được không",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_1094c8e4ed024b4ea91a",
+    "text": "Mệt quá em xin phép tắt đồng hồ tí đã",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_4cff2e589a774411ae5b",
+    "text": "Cho em nghỉ một chút nha, đang buồn ngủ lắm",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_d5799d751e45434796ba",
+    "text": "Em muốn pause phiên vì hôm nay thiếu ngủ",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_c967f6e6cbfd44e6ba91",
+    "text": "Giờ mình tạm dừng đi, có họp nhóm rồi",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_049c51107d4148ea9089",
+    "text": "Mình phải đi chuẩn bị meeting, pause phiên giúp em",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_6304068052c24bdf88ea",
+    "text": "Hẹn lại sau đã, giờ có việc gấp với đồng nghiệp",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_ac9ce4a8675b46778a0c",
+    "text": "Tạm nghỉ một lúc cho em đi họp nhóm nha",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_ae67c524a13d4961b159",
+    "text": "Em cần check mail gấp, tạm dừng giúp em đã",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_53962e387387447593fb",
+    "text": "Giờ pause phiên đi, có mail của thầy gửi tới rồi",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_946ee1334181481ba0bf",
+    "text": "Mình tạm dừng nhé, đang cần trả lời thư giảng viên",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  },
+  {
+    "id": "syn_b0a45bc0ecc24c3da31f",
+    "text": "Cho em nghỉ tí để xử lý email nha",
+    "original_intent": "focus_session_control",
+    "intent": "out_of_scope",
+    "reason": "pause/resume unsupported by current product scope"
+  }
+]

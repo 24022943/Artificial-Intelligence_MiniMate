@@ -1,0 +1,17 @@
+{
+  "best_lr": "lr_word_C2",
+  "best_svm": "svm_word_C1",
+  "best_ml": "svm_word_C1",
+  "best_including_baseline": "svm_word_C1",
+  "sklearn": "1.9.0",
+  "python": "3.14.5",
+  "train_sha": "1a26e0606e86",
+  "val_sha": "a10951e28313",
+  "train_sha256": "1a26e0606e8673dbf124e3dd27402116a6f9e4ddadddb33ef0afe8334215e08b",
+  "validation_sha256": "a10951e283136a1a2986121b75c15877175b11f769a190ce68b3dd02cf28dc82",
+  "model_sha256": "fb2e912ca874285e7f32fc54e78a5139b4bd901b2b58787b8f31f4c048309b09",
+  "deployment_choice": "best LR; SVM classification comparator",
+  "source_types": [
+    "ai_assisted_authored"
+  ]
+}

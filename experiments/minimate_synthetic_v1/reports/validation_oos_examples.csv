@@ -1,0 +1,85 @@
+﻿id,text,true_intent,sub_label,scope_reason,predicted_intent,confidence,decision
+syn_d79841200e5a4b20b87e,Giải nén file zip này giúp tôi nhé.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.762502,out_of_scope
+syn_01ea54bd6492440b9748,Mã hóa file tài liệu quan trọng này đi.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.583787,out_of_scope
+syn_59c311a9ae2244dfad7a,Chuyển đổi định dạng file video sang mp4 nào.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.688076,out_of_scope
+syn_a83c656c4e024993abe7,Gửi file đính kèm qua email cho giáo viên.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.705534,out_of_scope
+syn_ecdf65276f30488ba265,Sao chép toàn bộ ổ cứng C sang E giúp mình.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.625221,out_of_scope
+syn_30520e4c7c3242bc898b,Copy hết dữ liệu trong máy tính vào USB được không?,out_of_scope,file_operation,unsupported_request,out_of_scope,0.376293,clarify
+syn_2b850b6e033e46de9915,Xin hãy sao lưu toàn bộ thư mục Documents lại.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.505866,out_of_scope
+syn_0ccd74536031426fad86,Di chuyển tất cả file trong máy sang cloud.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.71433,out_of_scope
+syn_3e8a286ca18c4b99845d,Thay nội dung phần đầu báo cáo này cho dài hơn.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.395681,clarify
+syn_ebedd7ac42bf43daa8bd,Ghim sửa số điện thoại trong file Excel này đi.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.743342,out_of_scope
+syn_ff6bf15da5314c3185b5,Viết thêm đoạn kết luận vào bài văn giúp mình.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.43945,out_of_scope
+syn_7a5b1b89e133440d9efe,Đổi tên file và sửa nội dung chữ 'X' thành 'Y' luôn.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.59655,out_of_scope
+syn_51320fb94a3146ad91fe,Di chuyển file ảnh này sang folder khác giúp.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.7907,out_of_scope
+syn_b9ea9c9de02340659dbd,Cần phải move file bài toán vào thư mục 'Exam' của mình.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.609904,out_of_scope
+syn_7707d0008e87441487eb,Chuyển file thuyết trình từ Drive này sang Drive kia với.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.712257,out_of_scope
+syn_5bedb92154ec430c962c,Đưa file ghi chú của tui lên máy tính luôn.,out_of_scope,file_operation,unsupported_request,out_of_scope,0.608959,out_of_scope
+syn_1a5b2099fddc4634bb28,Mở phiên tập trung đi.,out_of_scope,resume,unsupported_action,focus_session_control,0.622692,accept
+syn_6fea2757a47d48e6b4d6,Bật chế độ học lên nào.,out_of_scope,resume,unsupported_action,out_of_scope,0.509814,out_of_scope
+syn_510a28d3a1f84d7a8cb3,Start focus session ngay này.,out_of_scope,resume,unsupported_action,focus_session_control,0.643893,accept
+syn_cce94c7107d74fc991fe,Gọi mình dậy và bắt đầu học thôi.,out_of_scope,resume,unsupported_action,focus_session_control,0.452091,accept
+syn_1119c69aa5094d7ebd74,Vừa mới tạm dừng giờ tiếp tục đi nào.,out_of_scope,resume,unsupported_action,out_of_scope,0.469943,out_of_scope
+syn_78ddd32493f44d0f89d1,Mở lại buổi học trên đó giúp mình.,out_of_scope,resume,unsupported_action,focus_session_control,0.448971,accept
+syn_1c40816420cd456cb8ac,Resume the session please.,out_of_scope,resume,unsupported_action,focus_session_control,0.308153,clarify
+syn_9c4378cf58c34195a1c8,Bật lại màn hình tập trung đi.,out_of_scope,resume,unsupported_action,out_of_scope,0.646894,out_of_scope
+syn_f1a4745b9d864679b0ed,Continue the study session I paused earlier.,out_of_scope,resume,unsupported_action,focus_session_control,0.311981,clarify
+syn_43a3907a968c4c70beef,"Nói tiếp giúp mình nhé, mình nghỉ hồi trước rồi.",out_of_scope,resume,unsupported_action,out_of_scope,0.375179,clarify
+syn_8bff996a772b4068ae35,Hết giờ chưa mà? Mình muốn làm tiếp bài toán cũ đó.,out_of_scope,resume,unsupported_action,out_of_scope,0.305969,clarify
+syn_690c91262ba44168b080,"Bấm nút resume đi, mình cần ôn lại phần điện tử.",out_of_scope,resume,unsupported_action,repeat_response,0.399815,clarify
+syn_58e4017a6fbc411290cb,Bật nhạc giúp em với.,out_of_scope,music_control,unsupported_request,out_of_scope,0.897788,out_of_scope
+syn_4a64cbab47284078bbaa,Đổi bài nhạc nào.,out_of_scope,music_control,unsupported_request,out_of_scope,0.756044,out_of_scope
+syn_55cb2239c15240f19037,Minimate đang phát gì vậy?,out_of_scope,music_control,unsupported_request,open_question,0.303655,clarify
+syn_04b381a7a99c4b8aa8ef,Tắt nhạc đi.,out_of_scope,music_control,unsupported_request,out_of_scope,0.849752,out_of_scope
+syn_a95142926c734bea8d48,"MiniMate ơi, mở Spotify lên giúp mình nghe bài 'Love Yourself' nào!",out_of_scope,music_control,unsupported_request,out_of_scope,0.536923,out_of_scope
+syn_ed3a40ef933543559e89,"Cảm thấy buồn quá, cậu bật cho mình nghe nhạc buồn đi mà.",out_of_scope,music_control,unsupported_request,out_of_scope,0.664242,out_of_scope
+syn_4a0f358a374d40f6a046,"Làm ơn tắt nhạc lại đi, ồn quá không tập trung được đâu.",out_of_scope,music_control,unsupported_request,out_of_scope,0.568032,out_of_scope
+syn_2204d716634f4c48809f,Minimete có biết bài hát gì hay không? Mở cho mình nghe một bản với.,out_of_scope,music_control,unsupported_request,out_of_scope,0.536576,out_of_scope
+syn_7a6c1e87602041fba1ef,Nói lại lần nữa đi em.,out_of_scope,focus_extension,unsupported_action,repeat_response,0.898541,accept
+syn_61644b4506144cd4ba75,Em vừa nói gì vậy?,out_of_scope,focus_extension,unsupported_action,repeat_response,0.74503,accept
+syn_73cc928222b44742a2a7,"Chờ chút, em nghe không rõ.",out_of_scope,focus_extension,unsupported_action,out_of_scope,0.381081,clarify
+syn_6dc329c006af411abe80,nhắc lại cho tôi nhé,out_of_scope,focus_extension,unsupported_action,repeat_response,0.758602,accept
+syn_fd82ae8afe43497b9090,"Cắt bớt đi 5 phút thôi, mình thấy dài quá rồi.",out_of_scope,focus_extension,unsupported_action,out_of_scope,0.362093,clarify
+syn_b7f29ef7a73445d4a5a4,"Giúp mình giảm thời gian lại đi, mệt quá.",out_of_scope,focus_extension,unsupported_action,out_of_scope,0.538506,out_of_scope
+syn_7c3ed8430d3147f0a0a8,"Thôi được rồi, bớt thêm vào một tí chút nhé.",out_of_scope,focus_extension,unsupported_action,out_of_scope,0.401208,out_of_scope
+syn_170ef7b352d7418ca931,Mình muốn giảm thời gian tập trung xuống đi.,out_of_scope,focus_extension,unsupported_action,out_of_scope,0.471849,out_of_scope
+syn_15f078bd50ae4e7da7ec,"Cắt ngắn đi 10 phút thôi, mình thấy mệt rồi.",out_of_scope,focus_extension,unsupported_action,out_of_scope,0.353024,clarify
+syn_90e6014409d44524a39a,"Giúp mình giảm thời gian lại đi, không làm được nữa đâu.",out_of_scope,focus_extension,unsupported_action,out_of_scope,0.335613,clarify
+syn_65133e3ac3a34b97b69a,Mình muốn rút ngắn phiên tập trung xuống một chút.,out_of_scope,focus_extension,unsupported_action,out_of_scope,0.454379,out_of_scope
+syn_5b4436a3574c4d19981b,"Thôi được, bớt thêm vào một tí chút nhé.",out_of_scope,focus_extension,unsupported_action,out_of_scope,0.498298,out_of_scope
+syn_b9ae3117d2404168bca3,"Minimate ơi, mở app TikTok cho mình với.",out_of_scope,external_app,unsupported_request,out_of_scope,0.491047,out_of_scope
+syn_d5d708b6adab471ab71b,Giúp mình gọi điện cho mẹ đi.,out_of_scope,external_app,unsupported_request,out_of_scope,0.770533,out_of_scope
+syn_c38c305768af458c9664,Mở Spotify và phát bài hát này nào.,out_of_scope,external_app,unsupported_request,out_of_scope,0.660576,out_of_scope
+syn_056c514372a842dbb8f8,Gửi tin nhắn cho bạn Nam nhé.,out_of_scope,external_app,unsupported_request,out_of_scope,0.610074,out_of_scope
+syn_04372fef37b54ee2a8b6,Bật đèn trong phòng lên giúp mình.,out_of_scope,external_app,unsupported_request,out_of_scope,0.792966,out_of_scope
+syn_3068c8e50ca149a0a6c9,Tắt TV ở góc kia với.,out_of_scope,external_app,unsupported_request,out_of_scope,0.575285,out_of_scope
+syn_aa715f0468494d92b221,Cho nhạc to lên đi em.,out_of_scope,external_app,unsupported_request,out_of_scope,0.721625,out_of_scope
+syn_b5834c6ee495407898e8,Đóng cửa sổ bên trái lại cho.,out_of_scope,external_app,unsupported_request,out_of_scope,0.62687,out_of_scope
+syn_3da2388bd447403b978d,Cho tôi xem hình ảnh trên camera phòng khách.,out_of_scope,device_control,unsupported_request,out_of_scope,0.58271,out_of_scope
+syn_e601e48c8ef045a7bb5e,Bật chế độ ghi hình lại ngay bây giờ.,out_of_scope,device_control,unsupported_request,out_of_scope,0.561802,out_of_scope
+syn_4c7ed1dd93ed46d8a242,Xóa video cũ từ camera ngoài sân ra.,out_of_scope,device_control,unsupported_request,out_of_scope,0.410239,out_of_scope
+syn_646e5f92769e48ac940f,Chuyển sang xem hình ảnh từ camera văn phòng.,out_of_scope,device_control,unsupported_request,out_of_scope,0.640747,out_of_scope
+syn_c1657f70c8de468b8908,"Em buồn ngủ quá, tạm dừng đi được không",out_of_scope,pause,unsupported_action,out_of_scope,0.44477,out_of_scope
+syn_1094c8e4ed024b4ea91a,Mệt quá em xin phép tắt đồng hồ tí đã,out_of_scope,pause,unsupported_action,out_of_scope,0.559043,out_of_scope
+syn_4cff2e589a774411ae5b,"Cho em nghỉ một chút nha, đang buồn ngủ lắm",out_of_scope,pause,unsupported_action,out_of_scope,0.507384,out_of_scope
+syn_d5799d751e45434796ba,Em muốn pause phiên vì hôm nay thiếu ngủ,out_of_scope,pause,unsupported_action,focus_session_control,0.295482,clarify
+syn_1ac2e2ee6703493586de,Bật cái quạt cho mát,out_of_scope,device_control,unsupported_request,out_of_scope,0.653126,out_of_scope
+syn_7613333d4754406f8f6a,"Mấy ngày nóng thế này, bật quạt đi",out_of_scope,device_control,unsupported_request,out_of_scope,0.624583,out_of_scope
+syn_5c8f1bf1254c461cbffe,Chạy cái quạt lên nhé,out_of_scope,device_control,unsupported_request,out_of_scope,0.563066,out_of_scope
+syn_0a73dccb3a784e388267,Giúp tớ bật máy lạnh,out_of_scope,device_control,unsupported_request,out_of_scope,0.703921,out_of_scope
+syn_d77278fd41894ea4958c,Mở cửa giúp em với,out_of_scope,device_control,unsupported_request,out_of_scope,0.800414,out_of_scope
+syn_090d162650cd4a58ba0f,"Cửa này đóng chặt quá, mở lại đi",out_of_scope,device_control,unsupported_request,out_of_scope,0.612355,out_of_scope
+syn_ccbf81101d7a465e8e37,Tự động mở cửa nào,out_of_scope,device_control,unsupported_request,out_of_scope,0.569936,out_of_scope
+syn_a4d71e6213674b6f9a31,"Vào phòng rồi mà còn khóa, mở cửa đi",out_of_scope,device_control,unsupported_request,out_of_scope,0.585758,out_of_scope
+syn_b6a3a0d77cd34a3294f3,"MiniMate, cậu gọi cho bên Aeon giúp tớ mua bữa trưa nhé.",out_of_scope,transaction,unsupported_request,out_of_scope,0.615031,out_of_scope
+syn_dfb1accbe8564a02a1b6,"Tớ đói quá, cậu đặt đồ ăn tới nhà cho mình với.",out_of_scope,transaction,unsupported_request,out_of_scope,0.60695,out_of_scope
+syn_ade56e19f7204c0185b5,Gọi shipper lấy món này đi ngay đã.,out_of_scope,transaction,unsupported_request,out_of_scope,0.597941,out_of_scope
+syn_e4f8aebd9da540838dba,Cậu xử lý đơn hàng giao hàng cho tớ được không?,out_of_scope,transaction,unsupported_request,out_of_scope,0.569403,out_of_scope
+syn_0a2102d71e8e4cc88552,"Mua vé chiếu 'Avatar 2' giúp tui với, muốn ngồi khu VIP.",out_of_scope,transaction,unsupported_request,out_of_scope,0.72498,out_of_scope
+syn_ebd411f30cef45bf9447,"Tạo đơn đặt vé phim Avatar 2 đi em, mình cần vé ngay.",out_of_scope,transaction,unsupported_request,out_of_scope,0.527171,out_of_scope
+syn_f44789fbd60d4d37a875,Gọi mua vé xem phim Avatar 2 cho mình được không?,out_of_scope,transaction,unsupported_request,out_of_scope,0.704946,out_of_scope
+syn_23ff7b42324d4399b7d3,"MinhMate ơi, mua vé rạp CGV chiếu phim Avatar 2 giúp tui nhé.",out_of_scope,transaction,unsupported_request,out_of_scope,0.627503,out_of_scope
+syn_da8f5124eb3a49dfb584,"Gọi đặt pizza giao nhanh cho tui, lấy ở cửa hàng gần nhất nhé.",out_of_scope,transaction,unsupported_request,out_of_scope,0.697874,out_of_scope
+syn_736e5b88fe9c488e9bd2,"Mình muốn gọi Pizza Hut về ăn ngay, đặt giúp mình đi.",out_of_scope,transaction,unsupported_request,out_of_scope,0.63461,out_of_scope
+syn_004b7b7bde3c40fca389,"MinhMate ơi, đặt món Pizza giao ngay tại nhà giúp tui với.",out_of_scope,transaction,unsupported_request,out_of_scope,0.622148,out_of_scope
+syn_3f3ddb573909445e923f,Đặt đồ ăn Pizza từ nhà hàng gần đây và giao gấp cho mình.,out_of_scope,transaction,unsupported_request,out_of_scope,0.59567,out_of_scope

@@ -1,0 +1,14 @@
+{
+  "threshold": 0.4,
+  "constraints_met_on_validation": true,
+  "n_total": 260,
+  "n_oos": 84,
+  "n_in_scope": 176,
+  "n_accepted": 168,
+  "accept_rate_all": 0.6461538461538462,
+  "clarify_rate_all": 0.10384615384615385,
+  "accuracy_on_accepted": 0.9523809523809523,
+  "false_reject_rate": 0.08522727272727272,
+  "false_accept_oos_rate": 0.08333333333333333,
+  "accepted_wrong_count": 8
+}

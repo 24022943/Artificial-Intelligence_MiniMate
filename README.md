@@ -143,3 +143,8 @@ python backend/main.py
 | **Tuần 2** *(Tuần 10)* | `09/11 – 15/11/2026` | Huấn luyện mô hình `TF-IDF + LR/SVM`, xây dựng Intent API & Task Manager 6 tác vụ, lập trình firmware nút nhấn/6 trạng thái & State Machine biểu cảm | **M2:** Model ML đạt chuẩn, Task Manager chạy đủ 6 tác vụ & giao thức 2 chiều ESP32 ↔ PC hoạt động |
 | **Tuần 3** *(Tuần 11)* | `16/11 – 22/11/2026` | Tích hợp STT/TTS, lắp ráp hoàn chỉnh phần cứng vào vỏ thiết bị, ghép nối màn hình thật & đồng bộ toàn bộ pipeline liên module | **M3:** Hoàn thiện Prototype phần cứng & thông suốt luồng Giọng nói → AI/Backend → Thiết bị |
 | **Tuần 4** *(Tuần 12)* | `23/11 – 29/11/2026` | Kiểm thử End-to-End, đo kiểm latency từ nút nhấn đến phản hồi, đánh giá UX, hoàn thiện báo cáo ML & diễn tập kịch bản Demo | **M4:** Hệ thống đạt chỉ số `Macro-F1` & độ trễ mục tiêu; hoàn tất tài liệu và sẵn sàng bảo vệ Demo |
+
+
+## Thực nghiệm TF-IDF + Logistic Regression và SVM
+
+Mã huấn luyện, CSV nguồn, các tập chia, hai model đã lưu và bảng validation nằm trong [experiments/minimate_synthetic_v1](experiments/minimate_synthetic_v1/README.md). Bộ này dùng 1.796 câu tổng hợp, ngưỡng LR 0,40 được chọn trên validation. Trạng thái rà soát nguồn và các thay đổi nhãn được ghi trong gói. Xem README của thực nghiệm để cài đặt, chạy lại và lấy hai file model/config cho server.

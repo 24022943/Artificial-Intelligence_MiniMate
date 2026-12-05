@@ -1,0 +1,74 @@
+[
+  {
+    "first": "syn_acd4932cde5545cfa710",
+    "second": "syn_7a4fbfd43640428a9c4c",
+    "similarity": 0.9559595264100492,
+    "same_intent": false
+  },
+  {
+    "first": "syn_c668ca1b69be4abdb2c6",
+    "second": "syn_8040057baafb4f819053",
+    "similarity": 0.9624213568063062,
+    "same_intent": false
+  },
+  {
+    "first": "syn_c668ca1b69be4abdb2c6",
+    "second": "syn_df8ea4db68e24e7d9910",
+    "similarity": 0.9535449450596036,
+    "same_intent": false
+  },
+  {
+    "first": "syn_7c3ed8430d3147f0a0a8",
+    "second": "syn_5b4436a3574c4d19981b",
+    "similarity": 0.9708228085483509,
+    "same_intent": true
+  },
+  {
+    "first": "syn_c5828d46a8c6406d9384",
+    "second": "syn_473e706fbabd4703b6a7",
+    "similarity": 0.9519490286652368,
+    "same_intent": true
+  },
+  {
+    "first": "syn_3d0e5095bb4b494c9615",
+    "second": "syn_d522da6b448149528bf5",
+    "similarity": 0.9643349274308074,
+    "same_intent": true
+  },
+  {
+    "first": "syn_68d0709a85194240afe4",
+    "second": "syn_1cb8a0403a99472fb4e8",
+    "similarity": 0.942132287574335,
+    "same_intent": true
+  },
+  {
+    "first": "syn_905a49e2258849daae2b",
+    "second": "syn_629f7bf136184325b8ef",
+    "similarity": 0.9608793170730333,
+    "same_intent": true
+  },
+  {
+    "first": "syn_67ad08ac1d4945eda521",
+    "second": "syn_bb757bf5be8840e1abd2",
+    "similarity": 0.9466362509935184,
+    "same_intent": true
+  },
+  {
+    "first": "syn_1270cc1f1e4c433a85ed",
+    "second": "syn_35e3055084e54319bccc",
+    "similarity": 0.9784387970838133,
+    "same_intent": true
+  },
+  {
+    "first": "syn_ed2af9335c2044b69751",
+    "second": "syn_3eaf6fed3cd14b918d73",
+    "similarity": 0.9488703656031486,
+    "same_intent": true
+  },
+  {
+    "first": "syn_4225bfda4c464f0ca9d6",
+    "second": "syn_5638434a9d484b2fbd3a",
+    "similarity": 0.952535508449567,
+    "same_intent": true
+  }
+]

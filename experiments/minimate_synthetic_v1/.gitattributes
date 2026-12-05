@@ -1,0 +1,2 @@
+# Preserve artifact and source bytes referenced by release_lock.json.
+* -text

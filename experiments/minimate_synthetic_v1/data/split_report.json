@@ -1,0 +1,70 @@
+{
+  "source_sha256": "c477a769dde1fb63477a44804676f244756711bf4da4cd677e53b36514810223",
+  "source_file": "minimate_synthetic.csv",
+  "original_rows": 1796,
+  "clean_rows": 1796,
+  "original_groups": 449,
+  "merged_groups": 438,
+  "label_corrections": 104,
+  "seed": 42,
+  "method": "StratifiedGroupKFold 5/7 train, 1/7 validation, 1/7 test",
+  "surface_similarity_grouping": "char_wb(3,5), cosine >=0.94; fitted only to define split groups",
+  "sizes": {
+    "test": 256,
+    "validation": 260,
+    "train": 1280
+  },
+  "per_intent": {
+    "test": {
+      "out_of_scope": 84,
+      "repeat_response": 28,
+      "schedule_reminder": 44,
+      "focus_session_control": 24,
+      "open_question": 40,
+      "greeting": 24,
+      "check_focus_session": 12
+    },
+    "validation": {
+      "out_of_scope": 84,
+      "open_question": 44,
+      "schedule_reminder": 48,
+      "focus_session_control": 24,
+      "repeat_response": 28,
+      "greeting": 24,
+      "check_focus_session": 8
+    },
+    "train": {
+      "out_of_scope": 416,
+      "open_question": 216,
+      "repeat_response": 144,
+      "schedule_reminder": 228,
+      "focus_session_control": 112,
+      "greeting": 124,
+      "check_focus_session": 40
+    }
+  },
+  "scope_reason_counts": {
+    "test": {
+      "unsupported_request": 56,
+      "unsupported_action": 28
+    },
+    "validation": {
+      "unsupported_request": 56,
+      "unsupported_action": 28
+    },
+    "train": {
+      "unsupported_request": 288,
+      "unsupported_action": 128
+    }
+  },
+  "metadata_review_status": {
+    "synthetic_unreviewed": 1796
+  },
+  "exact_or_group_leakage": false,
+  "limitations": [
+    "Synthetic data, human review unconfirmed",
+    "Surface similarity grouping does not guarantee semantic independence",
+    "Only 60 check_focus_session examples",
+    "Input has no list-reminder examples or OOS unclear_request subtype"
+  ]
+}

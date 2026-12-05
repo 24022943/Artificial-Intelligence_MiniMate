@@ -1,0 +1,261 @@
+﻿id,text,true_intent,pred_intent,confidence,decision,focus_scope_override,scope_reason
+syn_d79841200e5a4b20b87e,Giải nén file zip này giúp tôi nhé.,out_of_scope,out_of_scope,0.7625024284479075,out_of_scope,,unsupported_request
+syn_01ea54bd6492440b9748,Mã hóa file tài liệu quan trọng này đi.,out_of_scope,out_of_scope,0.5837870707712445,out_of_scope,,unsupported_request
+syn_59c311a9ae2244dfad7a,Chuyển đổi định dạng file video sang mp4 nào.,out_of_scope,out_of_scope,0.688075806547133,out_of_scope,,unsupported_request
+syn_a83c656c4e024993abe7,Gửi file đính kèm qua email cho giáo viên.,out_of_scope,out_of_scope,0.7055344947890141,out_of_scope,,unsupported_request
+syn_ecdf65276f30488ba265,Sao chép toàn bộ ổ cứng C sang E giúp mình.,out_of_scope,out_of_scope,0.6252210907715297,out_of_scope,,unsupported_request
+syn_30520e4c7c3242bc898b,Copy hết dữ liệu trong máy tính vào USB được không?,out_of_scope,out_of_scope,0.37629330744122325,clarify,,unsupported_request
+syn_2b850b6e033e46de9915,Xin hãy sao lưu toàn bộ thư mục Documents lại.,out_of_scope,out_of_scope,0.5058664738902576,out_of_scope,,unsupported_request
+syn_0ccd74536031426fad86,Di chuyển tất cả file trong máy sang cloud.,out_of_scope,out_of_scope,0.7143300606557972,out_of_scope,,unsupported_request
+syn_3e8a286ca18c4b99845d,Thay nội dung phần đầu báo cáo này cho dài hơn.,out_of_scope,out_of_scope,0.3956814126548219,clarify,,unsupported_request
+syn_ebedd7ac42bf43daa8bd,Ghim sửa số điện thoại trong file Excel này đi.,out_of_scope,out_of_scope,0.7433420578658979,out_of_scope,,unsupported_request
+syn_ff6bf15da5314c3185b5,Viết thêm đoạn kết luận vào bài văn giúp mình.,out_of_scope,out_of_scope,0.43945023909877784,out_of_scope,,unsupported_request
+syn_7a5b1b89e133440d9efe,Đổi tên file và sửa nội dung chữ 'X' thành 'Y' luôn.,out_of_scope,out_of_scope,0.5965497778212787,out_of_scope,,unsupported_request
+syn_51320fb94a3146ad91fe,Di chuyển file ảnh này sang folder khác giúp.,out_of_scope,out_of_scope,0.7906997176690541,out_of_scope,,unsupported_request
+syn_b9ea9c9de02340659dbd,Cần phải move file bài toán vào thư mục 'Exam' của mình.,out_of_scope,out_of_scope,0.6099040867571466,out_of_scope,,unsupported_request
+syn_7707d0008e87441487eb,Chuyển file thuyết trình từ Drive này sang Drive kia với.,out_of_scope,out_of_scope,0.712256909032598,out_of_scope,,unsupported_request
+syn_5bedb92154ec430c962c,Đưa file ghi chú của tui lên máy tính luôn.,out_of_scope,out_of_scope,0.6089589541292177,out_of_scope,,unsupported_request
+syn_5fe5c7a539404db4bb29,Cây xanh nó lấy ánh nắng mặt trời rồi chuyển hóa ra oxy và đường là như thế nào vậy bạn?,open_question,open_question,0.8767811501997023,accept,,
+syn_387ed1fd8ae849f2ab41,Quy trình cây cối dùng ánh sáng để nuôi mình gọi là gì và nó diễn ra trong lá không?,open_question,open_question,0.7817433557592943,accept,,
+syn_866e67b132cd439599c5,Cho mình biết xem thực vật làm sao mà biến nước và khí CO2 thành đường được.,open_question,open_question,0.6804281354881971,accept,,
+syn_6b7164a45fb24b32a278,"Quang hợp thì khác gì với hô hấp của con người nhỉ, giải thích giúp mình nha.",open_question,open_question,0.795793613522979,accept,,
+syn_c375a2af4f814aa2abb5,Sao giữa trời lại có tiếng nổ lớn và ánh sáng chớp nhoáng lúc mưa to nhỉ?,open_question,open_question,0.6290354791761102,accept,,
+syn_ba08e1917237485592e8,Sấm sét hình thành ở đâu và tại sao nó lại xuất hiện trong những cơn giông bão?,open_question,open_question,0.784549376271429,accept,,
+syn_521f0504ade14dca964a,Giải thích cho mình nghe xem điện tích tích tụ trong mây thì phải làm sao để gây ra sấm.,open_question,open_question,0.781644217319785,accept,,
+syn_a076fe45db1c489d892d,Tại sao khi có dông tố thì người ta lại sợ sấm sét đến vậy?,open_question,open_question,0.8180155127630802,accept,,
+syn_7ea876fc5f6849878ba7,Tự động nhắc mình ôn tập môn Toán sau 30 phút nữa đi.,schedule_reminder,schedule_reminder,0.6465903517721047,accept,,
+syn_1edec73890a444baa2ec,"Nghỉ nhé, đặt lời nhắc viết nhật ký vào lúc đi ngủ nào.",schedule_reminder,schedule_reminder,0.852410365571902,accept,,
+syn_1a244cf8cf164c2eb83d,Có thể nhớ mình uống nước trong giờ giải lao tiếp theo được không?,schedule_reminder,schedule_reminder,0.41834412195927706,accept,,
+syn_9b9b25fbda2d428f9a66,Đặt cái gì đó để nhắc nhở ôn bài trước khi bắt đầu lớp online.,schedule_reminder,schedule_reminder,0.8901864774960797,accept,,
+syn_e751459718d44798afd1,nhớ đặt báo cho mình học lại toán trước khi vào lớp nhé,schedule_reminder,schedule_reminder,0.8096484607212887,accept,,
+syn_26bfa3efc3b0464dabe0,cần một cái báo hiệu để ôn tập môn vật lý trước giờ lên lớp nha bạn,schedule_reminder,schedule_reminder,0.5857584408671037,accept,,
+syn_180faa2c5a214749aa72,đặt reminder giúp tớ ôn bài hóa học trước lúc online với nào,schedule_reminder,schedule_reminder,0.8254971911045423,accept,,
+syn_c4c13e8cc79f40db9d99,"tớ cần nhắc nhở chút xíu là sẽ đi học ngay, đừng bỏ qua nha",schedule_reminder,schedule_reminder,0.4513312986467189,accept,,
+syn_d1635d56caae48f7ae28,Hãy bắt đầu cho mình một buổi tập trung 45 phút nào!,focus_session_control,focus_session_control,0.8583517984295423,accept,,
+syn_db99fd15bc284051bb9e,"Bắt giờ đi, cần 1 tiếng đồng hồ.",focus_session_control,out_of_scope,0.3757917215843223,clarify,,
+syn_8ac88739bc05441fb2d8,"Được rồi, mở phiên học luôn nhé.",focus_session_control,focus_session_control,0.9015332046580649,accept,,
+syn_49fe9dfc4e0044718189,"Thôi xong, bắt đầu làm việc ngay bây giờ.",focus_session_control,focus_session_control,0.5289259457002177,accept,,
+syn_9184fa4736a74ebe9b4f,"Hỏng hết ý rồi, tắt luôn session đi.",focus_session_control,focus_session_control,0.5535009689143771,accept,,
+syn_1873749f53ad452cbfb8,"Mình không muốn học nữa đâu, hủy giúp mình.",focus_session_control,focus_session_control,0.40201134938169886,accept,,
+syn_3cb8052ea3ba49839a8c,"Thôi thôi, dừng việc này đi.",focus_session_control,focus_session_control,0.6106623196328596,accept,,
+syn_c98b284905ca4500b64e,"Bỏ qua đoạn này cho, đừng tập trung nữa.",focus_session_control,focus_session_control,0.3657638438135605,clarify,,
+syn_1a5b2099fddc4634bb28,Mở phiên tập trung đi.,out_of_scope,focus_session_control,0.622691800251641,accept,,unsupported_action
+syn_6fea2757a47d48e6b4d6,Bật chế độ học lên nào.,out_of_scope,out_of_scope,0.5098140864299846,out_of_scope,,unsupported_action
+syn_510a28d3a1f84d7a8cb3,Start focus session ngay này.,out_of_scope,focus_session_control,0.6438930732822115,accept,,unsupported_action
+syn_cce94c7107d74fc991fe,Gọi mình dậy và bắt đầu học thôi.,out_of_scope,focus_session_control,0.45209077423798455,accept,,unsupported_action
+syn_1119c69aa5094d7ebd74,Vừa mới tạm dừng giờ tiếp tục đi nào.,out_of_scope,out_of_scope,0.4699426792474021,out_of_scope,,unsupported_action
+syn_78ddd32493f44d0f89d1,Mở lại buổi học trên đó giúp mình.,out_of_scope,focus_session_control,0.44897101689630575,accept,,unsupported_action
+syn_1c40816420cd456cb8ac,Resume the session please.,out_of_scope,focus_session_control,0.3081531626136128,clarify,,unsupported_action
+syn_9c4378cf58c34195a1c8,Bật lại màn hình tập trung đi.,out_of_scope,out_of_scope,0.6468944800287617,out_of_scope,,unsupported_action
+syn_f1a4745b9d864679b0ed,Continue the study session I paused earlier.,out_of_scope,focus_session_control,0.31198060683622003,clarify,,unsupported_action
+syn_43a3907a968c4c70beef,"Nói tiếp giúp mình nhé, mình nghỉ hồi trước rồi.",out_of_scope,out_of_scope,0.3751794824792799,clarify,,unsupported_action
+syn_8bff996a772b4068ae35,Hết giờ chưa mà? Mình muốn làm tiếp bài toán cũ đó.,out_of_scope,out_of_scope,0.3059690305665205,clarify,,unsupported_action
+syn_690c91262ba44168b080,"Bấm nút resume đi, mình cần ôn lại phần điện tử.",out_of_scope,repeat_response,0.399814998681184,clarify,,unsupported_action
+syn_58e4017a6fbc411290cb,Bật nhạc giúp em với.,out_of_scope,out_of_scope,0.8977881601253227,out_of_scope,,unsupported_request
+syn_4a64cbab47284078bbaa,Đổi bài nhạc nào.,out_of_scope,out_of_scope,0.7560444981656721,out_of_scope,,unsupported_request
+syn_55cb2239c15240f19037,Minimate đang phát gì vậy?,out_of_scope,open_question,0.3036552024035655,clarify,,unsupported_request
+syn_04b381a7a99c4b8aa8ef,Tắt nhạc đi.,out_of_scope,out_of_scope,0.8497519779010065,out_of_scope,,unsupported_request
+syn_a95142926c734bea8d48,"MiniMate ơi, mở Spotify lên giúp mình nghe bài 'Love Yourself' nào!",out_of_scope,out_of_scope,0.5369232223499508,out_of_scope,,unsupported_request
+syn_ed3a40ef933543559e89,"Cảm thấy buồn quá, cậu bật cho mình nghe nhạc buồn đi mà.",out_of_scope,out_of_scope,0.6642420019954225,out_of_scope,,unsupported_request
+syn_4a0f358a374d40f6a046,"Làm ơn tắt nhạc lại đi, ồn quá không tập trung được đâu.",out_of_scope,out_of_scope,0.5680321777715779,out_of_scope,,unsupported_request
+syn_2204d716634f4c48809f,Minimete có biết bài hát gì hay không? Mở cho mình nghe một bản với.,out_of_scope,out_of_scope,0.5365759002964298,out_of_scope,,unsupported_request
+syn_7a6c1e87602041fba1ef,Nói lại lần nữa đi em.,out_of_scope,repeat_response,0.8985413148395213,accept,,unsupported_action
+syn_61644b4506144cd4ba75,Em vừa nói gì vậy?,out_of_scope,repeat_response,0.7450295799184693,accept,,unsupported_action
+syn_73cc928222b44742a2a7,"Chờ chút, em nghe không rõ.",out_of_scope,out_of_scope,0.3810813527887377,clarify,,unsupported_action
+syn_6dc329c006af411abe80,nhắc lại cho tôi nhé,out_of_scope,repeat_response,0.7586015126394455,accept,,unsupported_action
+syn_fd82ae8afe43497b9090,"Cắt bớt đi 5 phút thôi, mình thấy dài quá rồi.",out_of_scope,out_of_scope,0.36209284569815275,clarify,,unsupported_action
+syn_b7f29ef7a73445d4a5a4,"Giúp mình giảm thời gian lại đi, mệt quá.",out_of_scope,out_of_scope,0.538505677262267,out_of_scope,,unsupported_action
+syn_7c3ed8430d3147f0a0a8,"Thôi được rồi, bớt thêm vào một tí chút nhé.",out_of_scope,out_of_scope,0.40120831850618754,out_of_scope,,unsupported_action
+syn_170ef7b352d7418ca931,Mình muốn giảm thời gian tập trung xuống đi.,out_of_scope,out_of_scope,0.4718487317884127,out_of_scope,,unsupported_action
+syn_15f078bd50ae4e7da7ec,"Cắt ngắn đi 10 phút thôi, mình thấy mệt rồi.",out_of_scope,out_of_scope,0.3530237520859864,clarify,,unsupported_action
+syn_90e6014409d44524a39a,"Giúp mình giảm thời gian lại đi, không làm được nữa đâu.",out_of_scope,out_of_scope,0.33561315399807995,clarify,,unsupported_action
+syn_65133e3ac3a34b97b69a,Mình muốn rút ngắn phiên tập trung xuống một chút.,out_of_scope,out_of_scope,0.4543793804746255,out_of_scope,,unsupported_action
+syn_5b4436a3574c4d19981b,"Thôi được, bớt thêm vào một tí chút nhé.",out_of_scope,out_of_scope,0.4982975674312644,out_of_scope,,unsupported_action
+syn_2fe7e6cd347146958c6d,Báo cho mình một lời nhắc học vào lúc 9 giờ tối mai nhé.,schedule_reminder,schedule_reminder,0.959713092697887,accept,,
+syn_567d6c43a2df42879603,Tạo reminder giúp mình ôn tập môn Toán lúc 8h sáng nay nha.,schedule_reminder,schedule_reminder,0.89250965207851,accept,,
+syn_b241ffb7956f4c92b5b0,Cho tớ đặt hẹn nhở học tiếng Anh vào 7 giờ chiều hôm nay đi.,schedule_reminder,schedule_reminder,0.8521355341508129,accept,,
+syn_2391954dbc9942d5a7bc,Nhắc nhở mình học bài lúc 10h đêm nay được không?,schedule_reminder,schedule_reminder,0.9008002690440997,accept,,
+syn_da1de320b301488bb2d6,Nhắc mình học tiếng Anh lúc 10 giờ nhé mai mốt.,schedule_reminder,schedule_reminder,0.8544691273672093,accept,,
+syn_b2eb9dc368464477aab4,Cả ngày nay nhớ gọi điện nhắc mình làm bài tập 9h sáng nha.,schedule_reminder,schedule_reminder,0.7869476474532238,accept,,
+syn_dcd549021d274802bdb0,Đặt lời nhắc học toán vào lúc 3h chiều được không?,schedule_reminder,schedule_reminder,0.8756934393048831,accept,,
+syn_139ac6c7aab544e8a6ca,"Giờ này qua 2h rồi, nhắn mình ôn đề 14h50 nha MiniMate.",schedule_reminder,greeting,0.3003540491410135,clarify,,
+syn_b9ae3117d2404168bca3,"Minimate ơi, mở app TikTok cho mình với.",out_of_scope,out_of_scope,0.4910466113859436,out_of_scope,,unsupported_request
+syn_d5d708b6adab471ab71b,Giúp mình gọi điện cho mẹ đi.,out_of_scope,out_of_scope,0.7705329909585671,out_of_scope,,unsupported_request
+syn_c38c305768af458c9664,Mở Spotify và phát bài hát này nào.,out_of_scope,out_of_scope,0.6605764582272188,out_of_scope,,unsupported_request
+syn_056c514372a842dbb8f8,Gửi tin nhắn cho bạn Nam nhé.,out_of_scope,out_of_scope,0.610074301455463,out_of_scope,,unsupported_request
+syn_04372fef37b54ee2a8b6,Bật đèn trong phòng lên giúp mình.,out_of_scope,out_of_scope,0.7929659804938911,out_of_scope,,unsupported_request
+syn_3068c8e50ca149a0a6c9,Tắt TV ở góc kia với.,out_of_scope,out_of_scope,0.5752847846171509,out_of_scope,,unsupported_request
+syn_aa715f0468494d92b221,Cho nhạc to lên đi em.,out_of_scope,out_of_scope,0.7216245817659896,out_of_scope,,unsupported_request
+syn_b5834c6ee495407898e8,Đóng cửa sổ bên trái lại cho.,out_of_scope,out_of_scope,0.6268699274810662,out_of_scope,,unsupported_request
+syn_5c08de40dd17480fae36,nhớ nhắc tớ làm bài tập thứ ba sáng nay nha.,schedule_reminder,schedule_reminder,0.8504350362344455,accept,,
+syn_28ee441b0a014ac299c6,tạo lời nhắc ôn bài vào khoảng 9h sáng thứ tư tuần này.,schedule_reminder,schedule_reminder,0.9102724909920226,accept,,
+syn_59ab0accec74458ba02f,đặt báo thức học môn hóa học vào giữa buổi sáng mai nhé.,schedule_reminder,schedule_reminder,0.7577883781555155,accept,,
+syn_dc85d73b3c7b422faedb,mình cần reminder giải bài toán vào lúc 8 giờ sáng thứ năm,schedule_reminder,schedule_reminder,0.8264125782924646,accept,,
+syn_3da2388bd447403b978d,Cho tôi xem hình ảnh trên camera phòng khách.,out_of_scope,out_of_scope,0.5827095404107832,out_of_scope,,unsupported_request
+syn_e601e48c8ef045a7bb5e,Bật chế độ ghi hình lại ngay bây giờ.,out_of_scope,out_of_scope,0.5618023697391081,out_of_scope,,unsupported_request
+syn_4c7ed1dd93ed46d8a242,Xóa video cũ từ camera ngoài sân ra.,out_of_scope,out_of_scope,0.41023916482466743,out_of_scope,,unsupported_request
+syn_646e5f92769e48ac940f,Chuyển sang xem hình ảnh từ camera văn phòng.,out_of_scope,out_of_scope,0.6407467424815281,out_of_scope,,unsupported_request
+syn_0bbf018945a3425fb618,sấm sét xuất hiện là do nguyên nhân gì dẫn tới vậy?,open_question,open_question,0.7053713114059923,accept,,
+syn_7eac3c52d24a4336bff2,giải thích giúp mình xem từ trường của trái đất nó hoạt động thế nào,open_question,open_question,0.8802823536336066,accept,,
+syn_bd8e0c7fc0b94350adc7,quá trình thực vật biến nước thành oxy diễn ra như thế nào nhỉ,open_question,open_question,0.845715381372793,accept,,
+syn_0bae6f960f264c819d3a,tại sao khi thả rơi một vật lại bị hút về phía mặt đất thế bạn,open_question,open_question,0.7818461836675219,accept,,
+syn_192fa69fb24b44fca6c5,Hố đen là gì mà gọi là đen chứ?,open_question,open_question,0.7377743870294166,accept,,
+syn_71288bf07dc14a4293c8,Giải thích cho em hiểu về cái thứ gọi là hố đen đi.,open_question,open_question,0.7163019856651341,accept,,
+syn_077c8c3cb7c4480f974c,Tại sao ở đâu lại có những cái lỗ hút mọi thứ vào nhỉ?,open_question,open_question,0.7278146311798511,accept,,
+syn_a55f9897ce304306b104,Cơ chế hoạt động của hố đen trong thiên văn học ra sao?,open_question,open_question,0.8149252374015273,accept,,
+syn_a91650a002fb4569bcd9,Tại sao mặt trời lại mọc ra đằng đông rồi lại lặn xuống đằng tây vậy nhỉ?,open_question,open_question,0.8450216987289798,accept,,
+syn_6ff3f721dbee43f4a83d,"Giải thích giúp mình nghe, lý do gì mà người ta bảo mặt trời mọc ở hướng Đông chứ không phải là khác?",open_question,open_question,0.8891891126319069,accept,,
+syn_c0a1cef3d3db47ecab1b,Mặt trời mọc ở phương đông và lặn về phía tây là vì sao vậy hả bạn?,open_question,open_question,0.8498036381189962,accept,,
+syn_cce25c1c51d6412b9f47,Sao mình lại thấy mặt trời lúc nào cũng nhô lên từ hướng Đông và rồi lại chìm xuống phía Tây thế?,open_question,open_question,0.6677128095339263,accept,,
+syn_c6e299b8021a451eb9ab,Sao mình lại thấy mặt trời mọc ở đằng đông mà lặn ở bên tây vậy?,open_question,open_question,0.7772166943333881,accept,,
+syn_76dcec9e408445c1ae9f,Giải thích cho mình nghe tại sao ngày nào cũng là như thế nhỉ,open_question,open_question,0.8796729880035671,accept,,
+syn_e2e3693efdb342a5a52c,Tại sao mặt trời lại lên ở hướng đông và xuống phương tây chứ bạn,open_question,open_question,0.8311643487394371,accept,,
+syn_1a497e8b76f543e8beb3,mặt trời mọc phương đông lặn phương tây vì lý do j thế,open_question,open_question,0.7748984465796492,accept,,
+syn_5e69c80c6b3543a8ab31,"Ôi quên mất, nói lại xem định luật Newton là gì đi",repeat_response,repeat_response,0.9132479509324204,accept,,
+syn_6d7049f147c243aa996f,"Chào MiniMate, bạn vừa giảng gì vậy?",repeat_response,greeting,0.5882955438719041,accept,,
+syn_4b36612a948847a8a6bb,nhắc lại câu trả lời trên đi em,repeat_response,repeat_response,0.9502959386844307,accept,,
+syn_dff30c22aa9147b78a25,bạn giải thích lại chút cho em với,repeat_response,repeat_response,0.42149698113350054,accept,,
+syn_5a33036aa86441998019,Nhắc lại đi câu trước,repeat_response,repeat_response,0.929767348111714,accept,,
+syn_31b42723bb9c4d7fbb8c,Nói lại phần mình vừa đọc nhé,repeat_response,repeat_response,0.9500248985503363,accept,,
+syn_3091f98213cc45688401,Giúp em nhớ lại lời khuyên ôn tập Hóa mà hệ thống vừa gửi nào,repeat_response,repeat_response,0.6448016017495897,accept,,
+syn_239622b4163140a7ac0e,"Em nghe chưa rõ, nhắc lại giúp em đoạn vừa rồi",repeat_response,repeat_response,0.9431703666740742,accept,,
+syn_073576306a8b4774957b,Mình cần bắt đầu một phiên học mới nào,focus_session_control,focus_session_control,0.7224178165350621,accept,,
+syn_d90b450855714c8caf2a,bắt đầu đi 25 phút nhé mini mate,focus_session_control,focus_session_control,0.809140034163587,accept,,
+syn_7ed3c937c7a341b28a16,mở phiên học 25 phút cho em với,focus_session_control,focus_session_control,0.7865309534293548,accept,,
+syn_e74330695b2f4229aadc,start session 25 min please,focus_session_control,focus_session_control,0.6216724745939924,accept,,
+syn_5ec311a7d9e44459bfb4,mở giúp mình session 25 phút nhé,focus_session_control,focus_session_control,0.6595874225457379,accept,,
+syn_5c402dd22a5048c9be85,"bắt đầu thôi, cần 25 phút là được",focus_session_control,focus_session_control,0.8193154427683111,accept,,
+syn_27610fb7d7f94a24bc77,start 25p đi con,focus_session_control,out_of_scope,0.466891608633656,out_of_scope,,
+syn_27784a4492644a22b66a,xong chưa mau mở 25p nha,focus_session_control,focus_session_control,0.27437512455249125,clarify,,
+syn_3e8009f7fdc741d2a8e0,định lý pythagore là gì,open_question,open_question,0.7333715205561202,accept,,
+syn_4335b18fb5894a48bde3,giải thích cho mình công thức và cách chứng minh pythagore nhé,open_question,open_question,0.741724645593861,accept,,
+syn_680d836c98ac48a7b286,hình thành định lý này như thế nào?,open_question,open_question,0.7312965225979121,accept,,
+syn_7866afcf17cc416ab2c0,chứng minh định lý pythagore sao cho dễ hiểu,open_question,open_question,0.6806312880447681,accept,,
+syn_93c709738ded478db5fa,minimate cho mình biết ứng dụng của định luật Ohm trong đời sống hàng ngày nhé.,open_question,open_question,0.4422422167280575,accept,,
+syn_25eacf663dc94f4f861e,hóa ra hiện tượng khúc xạ ánh sáng lại được áp dụng trong việc chế tạo kính mắt thật thú vị nhỉ?,open_question,open_question,0.6033304943686659,accept,,
+syn_fc1a639acd244ed6a2da,giúp em hiểu mối liên hệ giữa lực đẩy Ác-si-mét và việc con tàu nổi trên mặt nước được không minimate?,open_question,open_question,0.3415488213095469,clarify,,
+syn_904ec8c851ee4161809c,tại sao khi ăn thức ăn mặn người ta lại bị khát nước nhiều hơn theo cơ chế sinh lý nào đó nhỉ?,open_question,open_question,0.7882982178035755,accept,,
+syn_d0624ade1eef419699d2,Nhắc tao dậy ôn bài lúc 6h sáng mai nha.,schedule_reminder,schedule_reminder,0.8431156548307785,accept,,
+syn_39e62e1c5c284811a1f8,Tự nhắc mình học lúc 7h sáng nay được không?,schedule_reminder,schedule_reminder,0.9199571109219132,accept,,
+syn_772f80f42a6e41ccbc16,Đặt hẹn nhở tôi học vào lúc 7 giờ sáng hôm nay nhé.,schedule_reminder,schedule_reminder,0.9349859044897009,accept,,
+syn_45fe99f229c146ab8c31,Lúc nào thì nhắc? Nhắc tao học lúc 7h sáng mai đi.,schedule_reminder,schedule_reminder,0.7677263752926984,accept,,
+syn_6418f17fcd6646dd9772,"Cho mình nhắc nhở học lúc 10h30 sáng nhé, không phải bắt đầu ngay.",schedule_reminder,schedule_reminder,0.7732659733821283,accept,,
+syn_08206f5c01884b93b2bd,"Nhắc tôi ôn tập lúc 9h tối mai với, cảm ơn.",schedule_reminder,schedule_reminder,0.776958468669272,accept,,
+syn_4e558a3fcdf14a56b16a,Đặt lời nhắc cho mình vào lúc 8h45 sáng mai được không?,schedule_reminder,schedule_reminder,0.9492405512396448,accept,,
+syn_915f38b210b24ed8b4a1,Hôm nay lúc 6h30 sáng thì nhắc mình học tiếng anh nhé.,schedule_reminder,schedule_reminder,0.7417017999701949,accept,,
+syn_619aafcd6ef74831839f,"Đặt lời nhắc cho mình vào lúc 8h tối mai nhé, cảm ơn MiniMate.",schedule_reminder,schedule_reminder,0.8799125085021978,accept,,
+syn_cdf6490cc12c46489dba,Mai tối 8 giờ sáng lập reminder giúp em học đi được chứ?,schedule_reminder,schedule_reminder,0.5167876263521187,accept,,
+syn_1ffb72ec0a4644bc8505,"Tối nay mai nhớ báo gì đó ở 8 giờ rồi nha, đừng bắt đầu session đâu.",schedule_reminder,schedule_reminder,0.6322853311618571,accept,,
+syn_fd784c7955d646ffbd2e,"Mình cần reminder lúc 20h ngày mai, không phải chạy lesson ngay.",schedule_reminder,schedule_reminder,0.6061840501721346,accept,,
+syn_aabf5e428a9840a58f6a,Cho mình nhớ học lúc 8h tối mai nha mấy bạn.,schedule_reminder,schedule_reminder,0.8042620514737099,accept,,
+syn_087c5ad93ecc4356b7e4,Nhớ báo con trước 8 giờ tối mai chút nữa nhé.,schedule_reminder,schedule_reminder,0.7208397875773138,accept,,
+syn_fb27e069f609410689d5,"Set reminder cho bé vào 20h ngày mai đi, đừng dài dòng.",schedule_reminder,schedule_reminder,0.5729521303194861,accept,,
+syn_cef0b1ffc9ba453db840,Gọi điện nhắc con lúc 8h tối mai được không?,schedule_reminder,schedule_reminder,0.7195313585050581,accept,,
+syn_cf55769fa02b4f89b750,"Cho mình cái cảnh báo vào lúc 9 giờ tối nay nha, chỉ cần nhắc nhở ôn bài thôi chứ không cần start session đâu nhé.",schedule_reminder,schedule_reminder,0.9336796175615835,accept,,
+syn_745e5d32214b4f91aa4c,"Nhớ đặt một cái reminder cho mình lúc 21h đêm này đi, làm ơn đừng hiểu nhầm là bắt đầu học ngay nha.",schedule_reminder,schedule_reminder,0.6025150263018627,accept,,
+syn_ebdb29e15d9b447c9319,"Đặt giúp mình tiếng chuông vào lúc 9 giờ tối nay để nhớ ra mà ôn bài nào, chỉ cần nhắc nhở thôi chứ không phải start session đâu.",schedule_reminder,schedule_reminder,0.9215409712538655,accept,,
+syn_827f149d678047229f3e,"Cho mình một cái thông báo vào lúc 9 giờ tối nay đi, chỉ cần nhắc nhở là đủ rồi, đừng hiểu lầm là bắt đầu phiên học ngay nhé.",schedule_reminder,schedule_reminder,0.8486228924705365,accept,,
+syn_16783ef0c87643479bd5,"Minima giúp đặt alarm học lúc 15h nhé, nhớ rõ đây chỉ là nhắc nhở nha, không phải bắt đầu phiên đâu.",schedule_reminder,schedule_reminder,0.7401099890623584,accept,,
+syn_af508a69cf3946a1931e,"Tạo event nhắc nhở vào 2h chiều đi, chỉ là tiếng nhắc thôi chứ chưa muốn học ngay cả.",schedule_reminder,schedule_reminder,0.6981791350005647,accept,,
+syn_425c0c07157b48948433,"Đặt hẹn nhắc nhở ôn thi lúc 14h nay với, đừng nhầm lẫn với lệnh start session nha.",schedule_reminder,schedule_reminder,0.7528648967546011,accept,,
+syn_05e7c8738f134b88b1c3,"Nhắc tớ lên lúc 10h tối mai đi, chỉ là lời nhắc nhở thôi, đừng hiểu lầm là bắt đầu học luôn nha.",schedule_reminder,schedule_reminder,0.8393044106204881,accept,,
+syn_d6fee048a1d54cd6a8a9,"Mình muốn nhớ ôn vật lý, nhắn lại cho mình lúc 7 giờ sáng Chủ nhật tuần sau nhé.",schedule_reminder,schedule_reminder,0.8251735117272841,accept,,
+syn_c75481bd57504db6bf9a,Cài reminder học bài vật lý vào thứ Bảy tối hay chủ nhật sớm?,schedule_reminder,schedule_reminder,0.7839548524901778,accept,,
+syn_02eb31c1b5904c3a8db3,Đặt thông báo nhắc nhở học bài tập vật lý vào sáng chủ nhật tới được không,schedule_reminder,schedule_reminder,0.9373098265763997,accept,,
+syn_79ab4650bb18461cb991,nhắc mình học môn vật lý vào sáng chúa nhật tuần tới lúc 7 giờ,schedule_reminder,schedule_reminder,0.9457326282869583,accept,,
+syn_f6b49199ba814e7a8783,"Tạm ngưng không được đâu, hủy luôn đi em bận việc.",focus_session_control,focus_session_control,0.9045723743451348,accept,,
+syn_269024478cff48949d2e,Cần kết thúc ngay lập tức phiên học này nhé.,focus_session_control,focus_session_control,0.82515677055577,accept,,
+syn_71af45d5d1864aa6b6f9,Em xin phép dừng hẳn buổi tập trung bây giờ.,focus_session_control,focus_session_control,0.6498939309912479,accept,,
+syn_c2dee76789824a80867c,Có việc急 cần xử lý nên phải hủy phiên ngay.,focus_session_control,focus_session_control,0.4356530153236222,accept,,
+syn_91f3f9b0774e4362a98e,"Có quá nhiều thứ phải học, mình hủy phiên này luôn đi chứ?",focus_session_control,focus_session_control,0.6885708481612192,accept,,
+syn_e23402b09ea14786bc55,"Mệt lắm rồi MiniMate, hãy dừng buổi học ngay cho mình nào.",focus_session_control,focus_session_control,0.347250534072427,clarify,,
+syn_07228871937046d6ac45,"Chấm dứt buổi tập trung đi em, người lớn gọi điện gấp.",focus_session_control,focus_session_control,0.513895110710942,accept,,
+syn_792d805653b643cd8e1f,"Hết sức mệt mỏi với lịch trình này, anh hủy session đi.",focus_session_control,focus_session_control,0.4785701915873985,accept,,
+syn_8b766ddaeb594e7699ae,"Đã hiểu hết rồi Minimate, cảm ơn nhiều!",greeting,greeting,0.7444364011967778,accept,,
+syn_d5f3fd9c32c94f39afd3,"Ok đó, mình đi ngủ đây chào cậu.",greeting,greeting,0.872229533892759,accept,,
+syn_36ff6bb6241f404d9231,"Chào tạm biệt MiniMate, hẹn gặp lại nhé.",greeting,greeting,0.9598090067357348,accept,,
+syn_71a59bbd8dce4e14ba74,"Xong việc rồi nè, bye bye!",greeting,greeting,0.8980052810180748,accept,,
+syn_c1657f70c8de468b8908,"Em buồn ngủ quá, tạm dừng đi được không",out_of_scope,out_of_scope,0.4447697795728831,out_of_scope,,unsupported_action
+syn_1094c8e4ed024b4ea91a,Mệt quá em xin phép tắt đồng hồ tí đã,out_of_scope,out_of_scope,0.5590428379156311,out_of_scope,,unsupported_action
+syn_4cff2e589a774411ae5b,"Cho em nghỉ một chút nha, đang buồn ngủ lắm",out_of_scope,out_of_scope,0.5073835930774113,out_of_scope,,unsupported_action
+syn_d5799d751e45434796ba,Em muốn pause phiên vì hôm nay thiếu ngủ,out_of_scope,focus_session_control,0.29548195345145695,clarify,,unsupported_action
+syn_92f5238a0ce14dc5a0b4,hệ mặt trời gồm những gì vậy?,open_question,open_question,0.7719144291424201,accept,,
+syn_612ede4cc5bc4efc9834,cấu trúc của hệ mặt trời thế nào mini mate?,open_question,open_question,0.7459384261342987,accept,,
+syn_a1f98087e6474f3d833f,nói sơ qua về các hành tinh trong hệ mặt trời nhé,open_question,open_question,0.6466604670740871,accept,,
+syn_c524833a27cc4dad8939,hệ mặt trời được cấu tạo từ đâu đến đâu,open_question,open_question,0.6797567395562155,accept,,
+syn_a18c3c9765fc4ce1bbb3,Cấu tạo của hệ mặt trời thì nó như thế nào vậy?,open_question,open_question,0.8909497181520308,accept,,
+syn_d0f2a2b26bce4a92b85b,Mình muốn biết hệ mặt trời gồm có những gì tất cả,open_question,open_question,0.6808216285542981,accept,,
+syn_700adc68434b4142a592,Giải thích cho mình nghe về thành phần bên trong hệ mặt trời được không,open_question,open_question,0.8218429417223961,accept,,
+syn_398b8a177cad48f3b8ee,Hỏi xem cấu trúc của vũ trụ quanh ta là sao mini mate?,open_question,open_question,0.562882303787984,accept,,
+syn_1bf3b3865edc4c5d8ad9,Hệ mặt trời có những hành tinh nào vậy?,open_question,open_question,0.7152863090812795,accept,,
+syn_5f013c6a5dc0480eb080,minimate cho mình biết hệ mặt trời gồm bao nhiêu hành tinh?,open_question,open_question,0.3960542349356434,clarify,,
+syn_a4c293aa32244c329dbf,hệ mặt trời cấu tạo từ gì mà bạn nói với em?,open_question,open_question,0.6056925501739019,accept,,
+syn_27294a66d26246ffb18a,thành phần chính của hệ mặt trời là cái gì,open_question,open_question,0.6697210722148905,accept,,
+syn_1ac2e2ee6703493586de,Bật cái quạt cho mát,out_of_scope,out_of_scope,0.6531263879842105,out_of_scope,,unsupported_request
+syn_7613333d4754406f8f6a,"Mấy ngày nóng thế này, bật quạt đi",out_of_scope,out_of_scope,0.6245830594441191,out_of_scope,,unsupported_request
+syn_5c8f1bf1254c461cbffe,Chạy cái quạt lên nhé,out_of_scope,out_of_scope,0.5630660976955311,out_of_scope,,unsupported_request
+syn_0a73dccb3a784e388267,Giúp tớ bật máy lạnh,out_of_scope,out_of_scope,0.7039213942983171,out_of_scope,,unsupported_request
+syn_d77278fd41894ea4958c,Mở cửa giúp em với,out_of_scope,out_of_scope,0.8004143940476548,out_of_scope,,unsupported_request
+syn_090d162650cd4a58ba0f,"Cửa này đóng chặt quá, mở lại đi",out_of_scope,out_of_scope,0.6123545488214517,out_of_scope,,unsupported_request
+syn_ccbf81101d7a465e8e37,Tự động mở cửa nào,out_of_scope,out_of_scope,0.5699362637327322,out_of_scope,,unsupported_request
+syn_a4d71e6213674b6f9a31,"Vào phòng rồi mà còn khóa, mở cửa đi",out_of_scope,out_of_scope,0.5857580816535506,out_of_scope,,unsupported_request
+syn_db88008ef13746fab3c3,Mình có đang học chưa?,check_focus_session,check_focus_session,0.6752920007190983,accept,,
+syn_fa3e490d9d7444b985d3,Phiên nào đó rồi chứ nhỉ?,check_focus_session,out_of_scope,0.20466159080454555,clarify,,
+syn_a7e7357c102342a3b9c9,Session đã start chưa?,check_focus_session,check_focus_session,0.47940369907188324,accept,,
+syn_4d3f938f71234917b5e0,Lần này mình có vào chế độ tập trung chưa?,check_focus_session,check_focus_session,0.37061590117164056,clarify,,
+syn_f78bb3b4e45f488e8bf1,còn mấy phút nữa mới hết phiên này?,check_focus_session,check_focus_session,0.9404712727605897,accept,,
+syn_6a0beaf28cc44b57b4cb,hỏi xem thời gian đếm ngược của mình hiện tại thế nào,check_focus_session,check_focus_session,0.48077058822406865,accept,,
+syn_97cddd600d28446c9f82,"báo cho em biết thời gian còn lại đi, con cần chuẩn bị chuyện gì đó khác rồi",check_focus_session,out_of_scope,0.2929778121326159,clarify,,
+syn_d47acd3c52584ebca5ad,phiên tập trung của nó hết bao lâu nữa?,check_focus_session,check_focus_session,0.8646489214241504,accept,,
+syn_c03e569e362a4e1e8966,minimate oi chào nha,greeting,greeting,0.9197284748854172,accept,,
+syn_00dd5be7b82a4e13980d,chao mini mate de,greeting,greeting,0.5706893672575303,accept,,
+syn_67ad08ac1d4945eda521,minimat ơi hello nhé,greeting,greeting,0.7545344480552275,accept,,
+syn_9b232e1636ae4e47b582,"mini mate à, chào cậu",greeting,greeting,0.9681191529759214,accept,,
+syn_81d4ec04c1a24ce8b1aa,"Minimat, mình quay lại rồi nè!",greeting,greeting,0.5670524560497247,accept,,
+syn_ceaa2c72f619406ebafb,"Chào MiniMate, hôm nay em làm gì đây?",greeting,greeting,0.8766217507242434,accept,,
+syn_5fdb7b07c73c437396b0,"Ơ MiniMate ơi, vẫn ở đây mà!",greeting,greeting,0.8413407232206298,accept,,
+syn_bb757bf5be8840e1abd2,"Minimat, hello!",greeting,greeting,0.5926987335388599,accept,,
+syn_5283b83aad1e4c12af7b,minimate ơi cậu có sẵn sàng chưa mình muốn bắt đầu học ngay nè,greeting,greeting,0.8370407782033037,accept,,
+syn_9f66f1f8745c4e3ba228,"chào mini mate của mình, hôm nay mình sẽ ôn tập toán với cậu đó",greeting,greeting,0.7426218716338966,accept,,
+syn_7e42dd304da0460d93dd,mini mate a ơi! Hôm nay cậu dẫn mình đi học bài nào?,greeting,greeting,0.7791288473227369,accept,,
+syn_9741864e0c454f03a983,"a mini mate thân yêu của tôi nè, hãy cùng nhau học hành đi",greeting,greeting,0.409169434067016,accept,,
+syn_3f41eeb58d6a4bf7ab5d,chao minimate! xong việc rồi em về đây,greeting,greeting,0.671428114765599,accept,,
+syn_9d757c3451f34db99772,"minimatê ơi, chào cậu. giờ bắt đầu vào học đi chứ",greeting,greeting,0.48158302762797,accept,,
+syn_c5fce67736184c0e8c94,"hi minimate, nhanh tay lên nào!",greeting,greeting,0.3545672536802806,clarify,,
+syn_109a44f7a7e8436c8a39,minimate! chào cậu nha,greeting,greeting,0.956971097901814,accept,,
+syn_e0b9ae88185846da9fff,chào minimate! xong việc rồi đây nè.,greeting,greeting,0.9278257400068828,accept,,
+syn_4de4ecf22031403cb4b7,"minimaT nhá, mình muốn học ngay bây giờ!",greeting,out_of_scope,0.3156342007059931,clarify,,
+syn_8ddd4fcdcfcf4c809d3a,alo minimate!!!! cho em xin bài tập nào?,greeting,greeting,0.30648764939841855,clarify,,
+syn_d1fdd411c68a48ae996a,"chào cậu nhé MinimaT, hãy giúp em với!",greeting,greeting,0.6034277845460322,accept,,
+syn_efac5b6de55d4adeadd6,Nói lại phần lịch học nào.,repeat_response,repeat_response,0.9821898180692591,accept,,
+syn_85825d3ee6314d7aa266,"Nhắc lại đoạn về lịch trình đi, mình lỡ nghe mất rồi.",repeat_response,repeat_response,0.8653529692223493,accept,,
+syn_77d1664018664500ad56,Có thể lặp lại phần lịch học không?,repeat_response,repeat_response,0.7915326477867651,accept,,
+syn_ed6e959f263d430aae4f,Hãy nhắc lại chi tiết về thời gian học nhé.,repeat_response,repeat_response,0.7002688617637114,accept,,
+syn_920c714831634f22b26d,Nói lại phần phân tích bài văn đi.,repeat_response,repeat_response,0.9605704853409577,accept,,
+syn_6412e27903984189a2f0,"Nhắc lại đoạn về bài văn nhé, mình chưa nhớ rõ.",repeat_response,repeat_response,0.8373097596914463,accept,,
+syn_6a418339a7254fed9398,Có thể nhắc lại phần bình luận về bài văn không?,repeat_response,repeat_response,0.8770137119945514,accept,,
+syn_fe1c0bd0143f49c4a8b7,Nói lại một chút về phần phân tích bài văn.,repeat_response,repeat_response,0.8635894043856988,accept,,
+syn_4e13923f76de45e18f33,Nói lại đoạn giải thích công thức đó đi em,repeat_response,repeat_response,0.8884398959075728,accept,,
+syn_fd4b9b1eba2e42bdb4ca,Nhắc lại phần tính toán trong câu trước cho mình với,repeat_response,repeat_response,0.8487605434912577,accept,,
+syn_9f727290502f4170a21c,Mày nói lại chút nữa xem sao,repeat_response,repeat_response,0.7076628549312083,accept,,
+syn_819d0cd3af754dfdb17f,đề nghị nhắc lại phần giải chi tiết công thức,repeat_response,repeat_response,0.9415808808603521,accept,,
+syn_c95ecb39677d41ea98bb,nhắc lại phần lịch trình học cuối,repeat_response,repeat_response,0.9440632425575867,accept,,
+syn_7158e70e82f342e787d1,Nói lại chút về lịch bài tập hôm nay,repeat_response,repeat_response,0.7026223918667871,accept,,
+syn_00d128fc02ad405ca82b,đưa lại thông tin lịch học cho mình nghe,repeat_response,repeat_response,0.654844641563385,accept,,
+syn_fcc6419ca77a44e7ae99,giải thích lại đoạn lịch trình vừa rồi,repeat_response,repeat_response,0.8541450888831515,accept,,
+syn_7916ea61fb48499ea2a8,Nhắc lại giờ cụ thể môn tiếng Anh trong lịch sáng đi,repeat_response,repeat_response,0.7990216152869333,accept,,
+syn_681a72f31bd14168b5a0,"Lịch sáng mà nó nói thì tiếng anh lúc mấy giờ, nói lại giúp tao với",repeat_response,repeat_response,0.7063022790579044,accept,,
+syn_597c05b6fe544cb9823c,Cái thời gian môn tiếng Anh trên lịch hôm nay là mấyโมง nhỉ?,repeat_response,repeat_response,0.3022070301113844,clarify,,
+syn_0b64ef5530f84353b8d9,Nói lại phần lịch học sáng có tiếng Anh không nhé,repeat_response,repeat_response,0.9439842398361387,accept,,
+syn_b6a3a0d77cd34a3294f3,"MiniMate, cậu gọi cho bên Aeon giúp tớ mua bữa trưa nhé.",out_of_scope,out_of_scope,0.6150305997009414,out_of_scope,,unsupported_request
+syn_dfb1accbe8564a02a1b6,"Tớ đói quá, cậu đặt đồ ăn tới nhà cho mình với.",out_of_scope,out_of_scope,0.606950389649079,out_of_scope,,unsupported_request
+syn_ade56e19f7204c0185b5,Gọi shipper lấy món này đi ngay đã.,out_of_scope,out_of_scope,0.5979405754899283,out_of_scope,,unsupported_request
+syn_e4f8aebd9da540838dba,Cậu xử lý đơn hàng giao hàng cho tớ được không?,out_of_scope,out_of_scope,0.5694025456489044,out_of_scope,,unsupported_request
+syn_0a2102d71e8e4cc88552,"Mua vé chiếu 'Avatar 2' giúp tui với, muốn ngồi khu VIP.",out_of_scope,out_of_scope,0.7249803513382845,out_of_scope,,unsupported_request
+syn_ebd411f30cef45bf9447,"Tạo đơn đặt vé phim Avatar 2 đi em, mình cần vé ngay.",out_of_scope,out_of_scope,0.5271712996215897,out_of_scope,,unsupported_request
+syn_f44789fbd60d4d37a875,Gọi mua vé xem phim Avatar 2 cho mình được không?,out_of_scope,out_of_scope,0.7049457487392796,out_of_scope,,unsupported_request
+syn_23ff7b42324d4399b7d3,"MinhMate ơi, mua vé rạp CGV chiếu phim Avatar 2 giúp tui nhé.",out_of_scope,out_of_scope,0.6275029169145316,out_of_scope,,unsupported_request
+syn_da8f5124eb3a49dfb584,"Gọi đặt pizza giao nhanh cho tui, lấy ở cửa hàng gần nhất nhé.",out_of_scope,out_of_scope,0.6978742666585803,out_of_scope,,unsupported_request
+syn_736e5b88fe9c488e9bd2,"Mình muốn gọi Pizza Hut về ăn ngay, đặt giúp mình đi.",out_of_scope,out_of_scope,0.6346102998582139,out_of_scope,,unsupported_request
+syn_004b7b7bde3c40fca389,"MinhMate ơi, đặt món Pizza giao ngay tại nhà giúp tui với.",out_of_scope,out_of_scope,0.6221480980923798,out_of_scope,,unsupported_request
+syn_3f3ddb573909445e923f,Đặt đồ ăn Pizza từ nhà hàng gần đây và giao gấp cho mình.,out_of_scope,out_of_scope,0.5956699994242192,out_of_scope,,unsupported_request
