@@ -4,7 +4,3 @@
 [submodule "minimate-esp"]
 	path = minimate-esp
 	url = https://github.com/gawgua/minimate-esp32s3-client.git
-[submodule "minimate_ttnt"]
-	path = minimate_ttnt
-	url = https://github.com/Hiepnguyen17/TTNT_MINIMATE.git
-	branch = main

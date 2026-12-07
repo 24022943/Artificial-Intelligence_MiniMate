@@ -55,7 +55,7 @@ Hệ thống MINIMATE hoạt động theo pipeline khép kín từ phần cứng
 | Vị trí | Nội dung |
 | --- | --- |
 | `experiments/minimate_synthetic_v1/` | CSV nguồn, split, mã training/eval, model LR/SVM và bảng validation |
-| `minimate-server/` | Submodule FastAPI/WebSocket, Qwen-ASR, BamiBERT và bộ nạp TF-IDF + LR |
+| `minimate-server/` | Submodule FastAPI/WebSocket, Qwen-ASR, RoBERTa v4 (ONNX INT8) và bộ nạp TF-IDF + LR |
 | `minimate-esp/` | Submodule firmware ESP32-S3, OLED, micro, nút bấm và loa |
 | `requirements.txt` | Môi trường mặc định cho thực nghiệm LR/SVM |
 | Nhánh `hiep` | Bản Joint v3 độc lập, ASR Zipformer + NLU ONNX INT8 + TTS Piper |
