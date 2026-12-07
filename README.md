@@ -11,56 +11,54 @@ Thiết bị hỗ trợ người học quản lý phiên học tập rảnh tay 
 
 ## ✨ Tính Năng Chính
 
-- **Nhận dạng ý định (Intent Classification) tiếng Việt:** Phân loại câu lệnh người dùng bằng mô hình học máy (`TF-IDF` kết hợp `Logistic Regression` / `SVM`) đối sánh với `Keyword Baseline`, có cơ chế kiểm soát ngưỡng tin cậy (*Clarification Threshold*) để hỏi lại khi câu lệnh mơ hồ hoặc thiếu thông tin.
-- **Quản lý phiên học & Điều phối tác vụ:**
-  1. **Bắt đầu phiên học:** Khởi tạo bộ đếm thời gian học tập theo yêu cầu.
-  2. **Hủy phiên học:** Dừng hoặc kết thúc sớm phiên học hiện tại.
-  3. **Hỏi thời gian còn lại:** Thông báo thời lượng còn lại của phiên học đang diễn ra.
-  4. **Hỏi trạng thái:** Báo cáo trạng thái hoạt động hiện tại của hệ thống và phiên học.
-  5. **Nhắc lại phản hồi:** Phát lại câu trả lời gần nhất của thiết bị.
-  6. **Hội thoại mở:** Chuyển các câu hỏi kiến thức hoặc trò chuyện ngoài tác vụ cố định sang module hội thoại mở.
-  7. **Lời nhắc:** Tạo và tra cứu lời nhắc theo chức năng của từng phiên bản backend.
-- **Tương tác giọng nói hai chiều (STT & TTS):** Chuyển đổi giọng nói tiếng Việt từ microphone sang văn bản (*Speech-to-Text*) và tổng hợp giọng nói phản hồi tự nhiên (*Text-to-Speech*).
-- **Tương tác phần cứng và biểu cảm:** Firmware đồng bộ màn hình với trạng thái xử lý. Phạm vi thiết kế gồm ba animation chính là lắng nghe, xử lý và trả lời; các trạng thái nghỉ, làm rõ và lỗi có thể dùng biểu cảm tĩnh. Sáu trạng thái logic gồm:
+- **Nhận dạng giọng nói tiếng Việt (STT):** Server chạy [Qwen3-ASR 1.7B fine-tune ViMD](https://huggingface.co/duclvQ/qwen3-asr-1.7b-vimd-full) trên CUDA hoặc CPU. Trước khi nhận dạng, âm thanh được lọc click (median 9 mẫu) và lọc thông cao 100 Hz để bỏ nhiễu nguồn tần số thấp đo được trên ESP32.
+- **Nhận dạng ý định (Intent Classification):** 7 intent: `check_focus_session`, `focus_session_control`, `greeting`, `open_question`, `out_of_scope`, `repeat_response`, `schedule_reminder`. Server có hai model, chọn trên dashboard, mỗi lúc chỉ nạp một model:
+  - **RoBERTa v4** (`hf_intent_v4`, ONNX INT8, mặc định): 91,4% trên tập test 256 câu, khoảng 16 ms/câu trên CPU, không dùng ngưỡng.
+  - **TF-IDF + Logistic Regression** (`minimate_synthetic_v1`): 87,5% trên cùng tập test, dưới 1 ms/câu, ngưỡng tin cậy **0,40**. Điểm thấp hơn ngưỡng trả về `-1` và thiết bị hỏi lại.
+- **Phản hồi bằng giọng nói (TTS):** [Piper](https://github.com/OHF-Voice/piper1-gpl) giọng `vi_VN-vais1000-medium`. Mỗi intent có một câu trả lời cố định, được tổng hợp sẵn lúc khởi động. Âm thanh trả về là PCM 16 kHz, tối đa 15 giây.
+- **Phiên tập trung (Focus timer):** Nói "bắt đầu hai mươi lăm phút", "tạm dừng", "tiếp tục", "dừng" hoặc "còn bao lâu". Server đọc thời lượng tiếng Việt từ transcript và gửi lệnh `FOCUS start/pause/resume/stop` cho thiết bị. ESP32 giữ bộ đếm, nên vẫn đếm tiếp khi server khởi động lại. Mặc định 5 phút, tối đa 1 giờ.
+- **Các tác vụ khác:** `repeat_response` phát lại câu trả lời gần nhất. `open_question` hiện chỉ trả lời "Để mình tìm nhé.", chỗ dành cho LLM sau này. `schedule_reminder` mới xác nhận bằng câu cố định, chưa lưu lời nhắc.
+- **Dashboard và trình giả lập:** `http://127.0.0.1:8000/dashboard` lưu 10 bản ghi gần nhất (âm thanh gốc, đã lọc, câu trả lời), transcript, intent, nhật ký thiết bị và ô chọn model intent. `/simulate` giả lập ESP32 bằng micro và loa của laptop, cùng giao thức và màn hình mặt biểu cảm 128×64.
+- **Biểu cảm trên thiết bị:** Firmware hiển thị mặt hoạt họa trên màn hình TFT theo trạng thái. Khi có phiên tập trung, màn hình hiện vòng đếm ngược `HH:MM:SS`, nhấp nháy khi tạm dừng và kêu bíp khi hết giờ. Các trạng thái:
   - `Idle` (Nghỉ)
-  - `Listening` (Đang nghe)
+  - `Listening` (Đang nghe, có thanh tiến độ 5 giây)
   - `Processing` (Đang xử lý)
   - `Speaking` (Đang trả lời)
-  - `Clarification` (Chờ làm rõ / Xác nhận)
-  - `Error` (Lỗi kết nối / Hệ thống)
+  - `Clarification` (Chờ làm rõ, khi intent là `out_of_scope` hoặc `-1`)
+  - Mất kết nối: màn hình hiện **Wi-Fi...** hoặc **Server...** và tự kết nối lại.
 
 ## 🏗️ Kiến Trúc Hệ Thống & Luồng Hoạt Động
 
-Hệ thống MINIMATE hoạt động theo pipeline khép kín từ phần cứng đầu cuối đến mô hình AI và quay lại thiết bị:
+ESP32-S3 và máy chạy server nằm cùng mạng Wi-Fi, nói chuyện qua WebSocket `ws://<IP máy chủ>:8000/ws/asr`.
 
-1. **Thu nhận tín hiệu (Hardware Input):** Người dùng nhấn nút trên thiết bị ESP32-S3 và nói vào microphone; thiết bị chuyển sang trạng thái `Listening` (màn hình hiển thị biểu cảm *Đang nghe*).
-2. **Chuyển đổi giọng nói (STT):** Âm thanh được gửi về máy tính qua giao thức giao tiếp và chuyển thành văn bản tiếng Việt; thiết bị chuyển sang trạng thái `Processing` (*Đang xử lý*).
-3. **Nhận dạng Intent (AI/ML Module):** Văn bản được đưa qua classifier đang chọn. LR cho nhãn và xác suất dùng ngưỡng làm rõ; SVM dùng điểm quyết định để đối chứng phân loại. Joint v3 trên nhánh `hiep` dự đoán thêm hành động và slot.
-4. **Quản lý trạng thái & Điều phối tác vụ (Task Manager & Dialogue):**
-   - Nếu độ tin cậy thấp hơn ngưỡng hoặc thiếu tham số (ví dụ: chưa rõ thời lượng học), hệ thống chuyển sang trạng thái `Clarification` (*Chờ làm rõ*) và yêu cầu người dùng xác nhận.
-   - Nếu đủ thông tin, bộ quản lý tác vụ thực thi hành động tương ứng hoặc chuyển sang module hội thoại mở.
-5. **Phản hồi đa phương thức (TTS & Embedded UI):** Backend sinh câu trả lời bằng giọng nói (TTS), gửi tín hiệu trạng thái `Speaking` (*Đang trả lời*) và âm thanh về ESP32-S3 để phát ra loa đồng bộ với animation trên màn hình OLED/TFT, đồng thời ghi log độ trễ (*Latency*) của toàn bộ quá trình.
+1. **Thu âm (ESP32-S3):** Người dùng nhấn nút và nói (0,4–5 giây). Micro INMP441 thu 16 kHz, thiết bị gửi PCM16 mono qua các frame nhị phân, rồi gửi text `END`.
+2. **Lọc âm và STT (server):** Server lọc click, lọc thông cao rồi chạy Qwen3-ASR. Mỗi lần chỉ một bản ghi vào model; các thiết bị khác chờ.
+3. **Intent:** Transcript đi qua model intent đang chọn. ID gửi cho ESP32 lấy theo tên nhãn, theo thứ tự enum `IntentId` của firmware, nên đổi model không cần sửa firmware.
+4. **Điều phối:** Lệnh phiên tập trung được tách từ transcript và gửi thành frame `FOCUS ...`. Các intent còn lại lấy câu trả lời cố định trong `app/replies.py`.
+5. **Phản hồi:** Server gửi âm thanh TTS (chunk ≤1600 byte), cuối cùng là một frame text chứa ID intent, đánh dấu hết câu trả lời. Thiết bị phát qua MAX98357A và đổi biểu cảm. Lỗi (bản ghi quá ngắn/dài, lỗi model) chỉ trả về `-1`.
+
+Đo ngày 2026-12-07 trên WSL không GPU (CPU BF16), câu lệnh 1,4–3 giây: từ `END` đến byte trả lời cuối mất 1,6–2,7 giây, gần như toàn bộ là ASR.
 
 ## 🛠️ Công Nghệ & Phần Cứng Sử Dụng
 
 | Phân hệ | Công nghệ / Thiết bị | Vai trò trong dự án |
 | :--- | :--- | :--- |
-| **AI / Machine Learning** | Python, Scikit-learn, Pandas, NumPy | Tiền xử lý dữ liệu tiếng Việt, trích xuất đặc trưng `TF-IDF`, huấn luyện `Logistic Regression` / `SVM`, đánh giá `Precision`, `Recall`, `Macro-F1`, `Confusion Matrix` |
-| **Backend & Voice** | Python, REST API / Serial / WebSocket, STT & TTS Engine | Điều phối tác vụ, quản lý trạng thái phiên học, hội thoại mở, chuyển đổi giọng nói ↔ văn bản và ghi log thời gian xử lý |
-| **Vi điều khiển & Firmware** | C/C++ (Arduino / ESP-IDF), ESP32-S3 | Đọc sự kiện nút nhấn, thu/phát âm thanh, quản lý State Machine thiết bị và truyền nhận dữ liệu với máy tính |
-| **Linh kiện ngoại vi & UI** | Màn hình OLED/TFT, Microphone, Loa & Mạch khuếch đại âm thanh, Nút nhấn | Hiển thị biểu cảm theo trạng thái và giao tiếp âm thanh trực tiếp với người dùng |
+| **AI / Machine Learning** | Python, Scikit-learn, Pandas, NumPy, ONNX Runtime | Dataset tiếng Việt, `TF-IDF + LR/SVM`, RoBERTa v4 ONNX INT8, đánh giá `Precision`, `Recall`, `Macro-F1`, `Confusion Matrix` |
+| **Backend & Voice** | Python 3.12, FastAPI, Uvicorn, WebSocket, PyTorch, Qwen3-ASR, Piper TTS | Nhận âm thanh, STT, intent, phiên tập trung, TTS, dashboard và trình giả lập |
+| **Vi điều khiển & Firmware** | C/C++ (Arduino, ESP32 core 3.x), ESP32-S3 DevKitC-1 N16R8 (8 MB PSRAM) | Nút nhấn, thu/phát âm thanh I2S, state machine, WebSocket, gửi log về server |
+| **Linh kiện ngoại vi & UI** | Micro INMP441, ampli MAX98357A + loa 4–8 Ω, màn hình TFT ST7789 2.0" 240×320 (SPI), nút nhấn | Giao tiếp âm thanh và hiển thị biểu cảm |
 
 ## 📂 Cấu trúc mã và các phiên bản
 
 | Vị trí | Nội dung |
 | --- | --- |
 | `experiments/minimate_synthetic_v1/` | CSV nguồn, split, mã training/eval, model LR/SVM và bảng validation |
-| `minimate-server/` | Submodule FastAPI/WebSocket, Qwen-ASR, RoBERTa v4 (ONNX INT8) và bộ nạp TF-IDF + LR |
-| `minimate-esp/` | Submodule firmware ESP32-S3, OLED, micro, nút bấm và loa |
+| `minimate-server/` | Submodule [gawgua/minimate-server](https://github.com/gawgua/minimate-server): FastAPI/WebSocket, Qwen3-ASR, RoBERTa v4 và TF-IDF + LR, Piper TTS, focus timer, dashboard, trình giả lập |
+| `minimate-esp/` | Submodule [gawgua/minimate-esp32s3-client](https://github.com/gawgua/minimate-esp32s3-client): firmware ESP32-S3, micro, màn hình, nút bấm và loa |
 | `requirements.txt` | Môi trường mặc định cho thực nghiệm LR/SVM |
 | Nhánh `hiep` | Bản Joint v3 độc lập, ASR Zipformer + NLU ONNX INT8 + TTS Piper |
 
-Joint v3 nằm trên nhánh `hiep`, commit `b358f7217862c0069a58e0e55d225c84a3f445a1` tại thời điểm cập nhật hướng dẫn. Mỗi phiên bản có README và requirements riêng. Cài vào môi trường ảo riêng cho từng phiên bản.
+Joint v3 nằm trên nhánh `hiep`, commit `b358f7217862c0069a58e0e55d225c84a3f445a1`. Model RoBERTa v4 mà server dùng lấy từ [Hiepnguyen17/TTNT_MINIMATE](https://github.com/Hiepnguyen17/TTNT_MINIMATE/tree/68a89c79660032454fff27b9f9bb01cbddeaf444/minimate_intent_v4), commit `68a89c7`. Mỗi phiên bản có README và requirements riêng. Cài vào môi trường ảo riêng cho từng phiên bản.
 
 ## 🚀 Cài đặt và chạy
 
@@ -97,31 +95,35 @@ Lệnh này tái tạo baseline và 12 cấu hình, chọn ngưỡng trên valid
 
 Mã, số liệu và hạn chế của thực nghiệm được trình bày trong [README LR/SVM](experiments/minimate_synthetic_v1/README.md).
 
-### 3. Server Qwen-ASR và ESP32
+### 3. Server và ESP32
 
-Server yêu cầu Python 3.12 theo README của submodule. Tạo môi trường riêng trong `minimate-server`. Với NVIDIA GPU, cài PyTorch tương thích driver bằng hướng dẫn của server trước khi cài requirements.
+Server dùng Python 3.12 và môi trường riêng trong `minimate-server`. Với NVIDIA GPU, cài PyTorch tương thích driver theo [hướng dẫn server](minimate-server/README.md) trước khi cài requirements. Không có GPU thì server chạy trên CPU; đặt `MODEL_DEVICE=cpu` và `MODEL_DTYPE=bf16` trong `.env` để giảm một nửa bộ nhớ của Qwen.
 
-Ví dụ Windows PowerShell từ gốc repo.
+Windows PowerShell, từ gốc repo:
 
 ```powershell
 cd minimate-server
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 Copy-Item .env.example .env
-New-Item -ItemType Directory -Force models/minimate_synthetic_v1 | Out-Null
-Copy-Item ../experiments/minimate_synthetic_v1/artifacts/intent_pipeline.joblib models/minimate_synthetic_v1/
-Copy-Item ../experiments/minimate_synthetic_v1/artifacts/inference_config.json models/minimate_synthetic_v1/
-```
-
-Sửa `.env` để chọn model khởi động. Muốn dùng LR, đặt `INTENT_DEFAULT_MODEL=tfidf_lr` và `INTENT_TFIDF_DIR=models/minimate_synthetic_v1`. BamiBERT là lựa chọn còn lại theo cấu hình server.
-
-```powershell
 .\.venv\Scripts\python.exe server.py
 ```
 
-Xem [hướng dẫn server](minimate-server/README.md) để cấu hình GPU, tải model, kiểm tra `/ready`, mở dashboard và chọn model. Hai file LR được sao chép từ `experiments/` vào thư mục model cục bộ của server. Thư mục đó được quy định bởi `.gitignore` riêng của submodule.
+Linux/macOS:
 
-Firmware, chân kết nối và thư viện Arduino nằm trong [hướng dẫn ESP32](minimate-esp/README.md). Mở `minimate-esp/minimate-esp32s3-client.ino`, tạo `config.h` từ `config.example.h` và đặt thông tin Wi-Fi/server theo hướng dẫn.
+```bash
+cd minimate-server
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+cp .env.example .env
+.venv/bin/python server.py
+```
+
+Lần chạy đầu tải Qwen3-ASR vào cache Hugging Face, RoBERTa v4 (khoảng 105 MB, kiểm tra SHA-256) vào `models/hf_intent_v4` và giọng Piper (61 MB). Các lần sau chạy được không cần mạng. Model TF-IDF + LR đã có sẵn trong `minimate-server/models/minimate_synthetic_v1`, trùng với `experiments/minimate_synthetic_v1/artifacts/intent_pipeline.joblib`, nên không cần sao chép. Muốn khởi động bằng LR, đặt `INTENT_DEFAULT_MODEL=tfidf_lr` trong `.env`, hoặc đổi model trên dashboard khi server đang chạy.
+
+Khi `http://127.0.0.1:8000/ready` trả về 200, mở `http://127.0.0.1:8000/dashboard` để nghe bản ghi và xem transcript, hoặc `http://127.0.0.1:8000/simulate` để thử không cần bo mạch. Cả hai chỉ mở được trên chính máy chạy server.
+
+Firmware, sơ đồ chân và thư viện Arduino nằm trong [hướng dẫn ESP32](minimate-esp/README.md). Mở `minimate-esp/minimate-esp32s3-client.ino`, tạo `config.h` từ `config.example.h`, điền Wi-Fi 2.4 GHz và IP LAN của máy chạy server vào `ASR_HOST`. Mở cổng 8000 trên tường lửa của máy chủ để ESP32 kết nối được. Bo mạch cần nguồn ổn định; nguồn yếu gây reset khi loa phát.
 
 ### 4. Bản offline Joint v3
 
@@ -141,17 +143,24 @@ Nhánh này có `src/minimate/`, `models/`, `tests/` và `reports/`. ASR dùng Z
 
 Giữ âm thanh dùng cho RQ2 tại `data/asr_test/`, hoặc `tests/data/audio/`, với bảng ánh xạ bản ghi, người nói, transcript chuẩn, transcript ASR và nhãn. `.gitignore` ở gốc cho phép theo dõi WAV/MP3/OGG/FLAC trong hai thư mục này. Khi có bản ghi để nộp, kiểm tra bằng `git status` trước commit.
 
+Để đo WER/CER và độ trễ trên các file WAV 16 kHz mono, dùng `scripts/benchmark.py` của server (xem [hướng dẫn server](minimate-server/README.md#wav-client-and-benchmark)).
+
 Các bản ghi tạm, âm thanh TTS, cache, môi trường ảo và thông tin kết nối cục bộ được bỏ qua. `.env.example`, `config.example.h`, dataset, báo cáo và model trong thư mục thực nghiệm được theo dõi. Git áp dụng `.gitignore` của từng submodule cho tệp trong repo con.
 
 ## 📊 Chỉ Số Đánh Giá Hệ Thống
 
-- **Đánh giá mô hình phân loại Intent:**
-  - Độ chính xác theo từng lớp và toàn cục: `Precision`, `Recall`, `Macro-F1`.
-  - Ma trận nhầm lẫn (`Confusion Matrix`) giữa các nhóm intent.
-  - Phân tích lỗi nhận dạng trên câu lệnh nhiễu từ STT và hiệu quả của ngưỡng yêu cầu làm rõ (*Clarification Threshold*).
-- **Đánh giá hiệu năng & Trải nghiệm thiết bị:**
-  - Độ trễ toàn trình (*End-to-End Latency*) từ thời điểm người dùng nhấn nút nói đến khi thiết bị phát âm thanh và đổi biểu cảm phản hồi.
-  - Tốc độ làm tươi khung hình animation trên màn hình OLED/TFT và độ ổn định khi hoạt động liên tục.
+- **Đánh giá mô hình phân loại Intent** (tập test 256 câu của nhóm):
+
+  | Model | Độ chính xác | Thời gian/câu (CPU) | Ngưỡng |
+  | --- | --- | --- | --- |
+  | RoBERTa v4 ONNX INT8 | 91,4% | ~16 ms | Không |
+  | TF-IDF + LR | 87,5% (trước ngưỡng) | <1 ms | 0,40 |
+
+  Phần lớn lỗi của RoBERTa v4 là khác biệt cách gán nhãn: tập test gán "tiếp tục", "hủy" và lời chào có nhắc việc học là `out_of_scope`, còn RoBERTa v4 gán `focus_session_control` và `greeting`. Ngoài ra còn đánh giá `Precision`, `Recall`, `Macro-F1`, `Confusion Matrix` và hiệu quả của ngưỡng làm rõ trên câu lệnh nhiễu từ STT.
+- **Đánh giá ASR:** WER/CER trên bản ghi thật bằng `scripts/benchmark.py --references`.
+- **Hiệu năng & trải nghiệm thiết bị:**
+  - Độ trễ từ `END` đến hết câu trả lời: 1,6–2,7 giây trên CPU, gần như toàn bộ là ASR.
+  - Tốc độ animation và độ ổn định khi hoạt động liên tục.
 
 ## 👥 Thành Viên Nhóm 10 & Phân Công Trách Nhiệm
 
